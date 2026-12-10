@@ -1,6 +1,6 @@
 # Nano Banana 3 Prompts 🍌
 
-<img align="right" src="assets/seeapi.png" alt="SeeAPI" width="160">
+![SeeAPI’s Nano Banana 3 Prompts cover, with a banana separated into silhouette, selection and shadow layers.](assets/nano-banana-3-prompts-cover.webp)
 
 Explore image generation and editing workflows curated by SeeAPI. Start with the preview, follow the steps, and adapt the prompt to your own image.
 
