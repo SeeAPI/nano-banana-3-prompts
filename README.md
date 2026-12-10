@@ -2,7 +2,13 @@
 
 Explore image generation and editing workflows curated by SeeAPI. Start with the preview, follow the steps, and adapt the prompt to your own image.
 
-When you find a prompt you like, try it in the [SeeAPI image generator](https://nanobanana.seeapi.com/). Through January 8, 2027, Nano Banana 3 uses **50% fewer credits** with the SeeAPI provider on all paid plans, including one-time credit packs. [Offer details](https://www.seeapi.com/pricing/) · [API documentation](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
+## What’s new in Nano Banana 3
+
+Google’s Nano Banana 3 gives you finer control over individual objects than earlier Nano Banana models and keeps subjects and layouts more consistent across edits. On a product poster, for example, you can recolor the headphones using a hex code, revise the headline in a second pass, then extract the headphones on a transparent background. The model can also split a flat image into layers and fill in the background behind an object. [Google’s model announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+
+> Try a prompt from the collection in the [SeeAPI image generator](https://nanobanana.seeapi.com/) for **half the usual credits** through **January 8, 2027**. Select the SeeAPI provider to use the offer with any paid plan or one-time credit pack.
+>
+> [Offer details](https://www.seeapi.com/pricing/) · [Nano Banana 3 API documentation](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
 
 ## Browse by category
 
