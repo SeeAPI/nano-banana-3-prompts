@@ -1,5 +1,7 @@
 # Nano Banana 3 Prompts 🍌
 
+<img align="right" src="assets/seeapi.png" alt="SeeAPI" width="160">
+
 Explore image generation and editing workflows curated by SeeAPI. Start with the preview, follow the steps, and adapt the prompt to your own image.
 
 ## What’s new in Nano Banana 3
