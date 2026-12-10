@@ -1,0 +1,116 @@
+# Nano Banana 3 プロンプト集 🍌
+
+![SeeAPI の Nano Banana 3 プロンプト集の表紙](assets/nano-banana-3-prompts-cover.webp)
+
+[English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · [Español](README.es.md)
+
+SeeAPI が選んだ画像生成・編集の作例を、プレビューと手順で紹介します。試したい作例を選び、自分の写真やテーマに合わせて調整してください。コピー用のプロンプトは英語の原文で掲載しています。
+
+## Nano Banana 3 の新機能
+
+画像内の要素を個別に扱いやすくなり、編集を重ねても顔立ちや製品の形、レイアウトの一貫性を保ちやすくなりました。
+
+| 機能 | 活用例 |
+| --- | --- |
+| レイヤー分離 | ポスターを見出し、製品、背景に分けます。製品を移動すると、隠れていた背景が補われます。 |
+| 透過PNG | 透明な背景のステッカーを生成したり、写真から被写体を切り抜いて別の背景に重ねたりできます。 |
+| 部分編集 | ヘッドホンの革だけを指定のHEXカラーに変更したり、レイアウトを保ったまま見出しを差し替えたりできます。 |
+| 被写体の一貫性 | スタジオ写真を基に、モデルの顔立ちを保ちながら衣装や場所を変えられます。 |
+| 8Kへの拡大 | ネイティブの1Kまたは2Kで生成し、必要に応じて4Kや8Kにアップスケールできます。 |
+
+[Google のモデル紹介](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [SeeAPI の出力設定](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
+
+> [SeeAPI の画像生成ツール](https://nanobanana.seeapi.com/)で気になるプロンプトをお試しください。期間限定で、プロバイダーに SeeAPI を選ぶと、すべての有料プランと買い切りのクレジットパックで消費クレジットが通常の半分になります。[キャンペーン詳細](https://www.seeapi.com/pricing/) · [API ドキュメント](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
+
+<a id="categories"></a>
+
+## カテゴリから探す
+
+5カテゴリ、全29作例。プレビューまたはタイトルから手順と英語プロンプトを開けます。出典欄から各作者の投稿に移動できます。
+
+[ポートレート (5)](#category-portraits) · [ポスターとタイポグラフィ (6)](#category-posters-and-typography) · [製品とブランディング (6)](#category-products-and-branding) · [レイヤーと切り抜き (7)](#category-layers-and-cutouts) · [キャラクターとゲーム素材 (5)](#category-characters-and-game-assets)
+
+<a id="category-portraits"></a>
+
+## ポートレート
+
+| プレビュー | ワークフロー | 出典 |
+| --- | --- | --- |
+| <a href="cases/portraits/studio-to-cafe/README.ja.md"><img src="cases/portraits/studio-to-cafe/preview.webp" width="230" alt="青い刺繍の衣装でスタジオにいるモデルと、黄色の衣装でカフェにいる同じモデル。"></a> | [**スタジオからカフェへ、同じモデルを撮る**](cases/portraits/studio-to-cafe/README.ja.md)<br><em>テキストから画像を生成 → 参照画像から生成・編集</em><br>スタジオポートレートを生成 → 参照画像に指定 → カフェに変更 | [@KhanWasdn](https://x.com/KhanWasdn/status/2130537541254390147) |
+| <a href="cases/portraits/midnight-kitchen/README.ja.md"><img src="cases/portraits/midnight-kitchen/preview.webp" width="230" alt="作者の比較投稿の1枚目。暖色の一灯で顔を照らしています。"></a> | [**裸電球ひとつで撮る深夜のポートレート**](cases/portraits/midnight-kitchen/README.ja.md)<br><em>参照画像から生成・編集</em><br>顔写真 → 暖色の一灯照明 → ローキーの接写 | [@ozansihay](https://x.com/ozansihay/status/2130337478460469424) |
+| <a href="cases/portraits/four-expressions/README.ja.md"><img src="cases/portraits/four-expressions/preview.webp" width="230" alt="スタイリングをそろえ、表情を変えた4枚のスタジオ写真。"></a> | [**ひとりのモデルで作る4表情のコンタクトシート**](cases/portraits/four-expressions/README.ja.md)<br><em>テキストから画像を生成</em><br>モデルを設定 → 表情を4つ指定 → 2×2に配置 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130516889487200373) |
+| <a href="cases/portraits/trail-to-studio/README.ja.md"><img src="cases/portraits/trail-to-studio/preview.webp" width="230" alt="左は屋外の参照写真、右はスタジオ風の仕上がり。"></a> | [**登山写真をスタジオポートレートに**](cases/portraits/trail-to-studio/README.ja.md)<br><em>参照画像から生成・編集</em><br>屋外写真 → ポーズと照明を変更 → スタジオ撮影風に | [@RockGrokAI](https://x.com/RockGrokAI/status/2130403291700043943) |
+| <a href="cases/portraits/snowy-palace/README.ja.md"><img src="cases/portraits/snowy-palace/preview.webp" width="230" alt="雪の中の全身像。作者によると、比較投稿の3枚目が Nano Banana 3 の出力です。"></a> | [**雪の故宮で赤い馬面裙を撮る**](cases/portraits/snowy-palace/README.ja.md)<br><em>テキストから画像を生成</em><br>衣装を指定 → 赤壁を背景に構図を決める → 全身ポートレート | [@0xbawan](https://x.com/0xbawan/status/2130481639793033574) |
+
+<a id="category-posters-and-typography"></a>
+
+## ポスターとタイポグラフィ
+
+| プレビュー | ワークフロー | 出典 |
+| --- | --- | --- |
+| <a href="cases/posters-and-typography/risograph-city/README.ja.md"><img src="cases/posters-and-typography/risograph-city/preview.webp" width="230" alt="マット紙の見開きに描かれた街の風景。"></a> | [**リソグラフで描く街の見開き**](cases/posters-and-typography/risograph-city/README.ja.md)<br><em>テキストから画像を生成</em><br>街の風景 → 2色の版画 → 本の見開き | [@offxaii](https://x.com/offxaii/status/2130545211311030473) |
+| <a href="cases/posters-and-typography/station-qr-poster/README.ja.md"><img src="cases/posters-and-typography/station-qr-poster/preview.webp" width="230" alt="ロンドン地下鉄のホームに掲出された黄色いバナナ広告。"></a> | [**QRコード入りの駅貼りポスター**](cases/posters-and-typography/station-qr-poster/README.ja.md)<br><em>テキストから画像を生成</em><br>リンク先を指定 → ポスターを作成 → 駅に掲出したイメージを生成 | [@fofrAI](https://x.com/fofrAI/status/2130366047903740068) |
+| <a href="cases/posters-and-typography/negative-space-poster/README.ja.md"><img src="cases/posters-and-typography/negative-space-poster/preview.webp" width="230" alt="シルエットを重ねて構成したグラフィックポスター。"></a> | [**ひとつの輪郭にふたつのモチーフ**](cases/posters-and-typography/negative-space-poster/README.ja.md)<br><em>テキストから画像を生成</em><br>モチーフを2つ選ぶ → 輪郭を共有 → 余白を生かしたポスター | [@Gdgtify](https://x.com/Gdgtify/status/2130524590753648762) |
+| <a href="cases/posters-and-typography/fictional-metro-map/README.ja.md"><img src="cases/posters-and-typography/fictional-metro-map/preview.webp" width="230" alt="海岸線と路線の凡例が入ったリバティーシティの地下鉄路線図。"></a> | [**架空都市の地下鉄路線図**](cases/posters-and-typography/fictional-metro-map/README.ja.md)<br><em>テキストから画像を生成</em><br>地区を設定 → 路線を引く → 駅名を配置 | [@thelensofpeet](https://x.com/thelensofpeet/status/2130389700317721013) |
+| <a href="cases/posters-and-typography/landmark-poster/README.ja.md"><img src="cases/posters-and-typography/landmark-poster/preview.webp" width="230" alt="1枚の紙に並ぶ上海の2つの眺め。写真の下に建物のミニチュア風イラストがあります。"></a> | [**ランドマークの写真とミニチュアを並べたポスター**](cases/posters-and-typography/landmark-poster/README.ja.md)<br><em>参照画像から生成・編集</em><br>風景写真 → ミニチュア風イラスト → 地名を入れる | [@jixinzi](https://x.com/jixinzi/status/2130537025724142051)<br>[作者のプロンプト](https://x.com/jixinzi/status/2130537429102915839) |
+| <a href="cases/posters-and-typography/masked-keyboard-poster/README.ja.md"><img src="cases/posters-and-typography/masked-keyboard-poster/preview.webp" width="230" alt="左から、Rohit Ghumare の実験に使われた「LAUNCH」ポスター、マスク、キーボードの交換結果。"></a> | [**マスクでポスターのキーボードだけを交換**](cases/posters-and-typography/masked-keyboard-poster/README.ja.md)<br><em>参照画像から生成・編集</em><br>ポスターとマスク → キーボードを交換 → 見出しと影を比較 | [@ghumare64](https://x.com/ghumare64/status/2130379021024116909)<br>[作者のプロンプト、マスク、結果](https://rohitghumare.com/blog/nano-banana-3-in-practice/) |
+
+<a id="category-products-and-branding"></a>
+
+## 製品とブランディング
+
+| プレビュー | ワークフロー | 出典 |
+| --- | --- | --- |
+| <a href="cases/products-and-branding/collectors-card/README.ja.md"><img src="cases/products-and-branding/collectors-card/preview.webp" width="230" alt="えんじ色のカードを正面、ローアングル、接写で見せた3枚。"></a> | [**コレクターカードを3つの視点で見せる**](cases/products-and-branding/collectors-card/README.ja.md)<br><em>テキストから画像を生成 → 参照画像から生成・編集</em><br>ブランド名 → 正面 → ローアングルと接写 | [@AmirMushich](https://x.com/AmirMushich/status/2130392121224081425)<br>[正面のプロンプト](https://x.com/AmirMushich/status/2130392126273867793) |
+| <a href="cases/products-and-branding/headphone-colorway/README.ja.md"><img src="cases/products-and-branding/headphone-colorway/preview.webp" width="230" alt="作者が並べた、クリーム色とオレンジ色の革の比較。"></a> | [**ヘッドホンの革だけを指定色に**](cases/products-and-branding/headphone-colorway/README.ja.md)<br><em>参照画像から生成・編集</em><br>製品写真 → 革部分を選択 → HEXカラーを適用 | [@maobao_ai](https://x.com/maobao_ai/status/2130511732489797776) |
+| <a href="cases/products-and-branding/industrial-detail/README.ja.md"><img src="cases/products-and-branding/industrial-detail/preview.webp" width="230" alt="ケースの曲線に沿って接写した腕時計のりゅうず。"></a> | [**製品を象徴するディテールのマクロ撮影**](cases/products-and-branding/industrial-detail/README.ja.md)<br><em>テキストから画像を生成</em><br>製品名 → 特徴的な部品を選ぶ → 接写 | [@AmirMushich](https://x.com/AmirMushich/status/2130427864667615647)<br>[作者のプロンプト](https://x.com/AmirMushich/status/2130427869902033290) |
+| <a href="cases/products-and-branding/drink-identity-board/README.ja.md"><img src="cases/products-and-branding/drink-identity-board/preview.webp" width="230" alt="同じ缶を使った ZIP のブランドボードと製品ポスター。"></a> | [**エナジードリンクのブランドボード**](cases/products-and-branding/drink-identity-board/README.ja.md)<br><em>テキストから画像を生成</em><br>ブランド設定 → デザインボード → 缶のモックアップ | [@Bohsco](https://x.com/Bohsco/status/2130507611695092069)<br>[作者のプロンプト](https://x.com/Bohsco/status/2130507867853590793) |
+| <a href="cases/products-and-branding/recursive-record-sleeve/README.ja.md"><img src="cases/products-and-branding/recursive-record-sleeve/preview.webp" width="230" alt="客、レコード箱、ジャケットがジャケットの絵の中に再び現れます。"></a> | [**レコードジャケットの中に同じジャケットを描く**](cases/products-and-branding/recursive-record-sleeve/README.ja.md)<br><em>テキストから画像を生成</em><br>レコード店 → ジャケットの中に場面を反復 → 角度を合わせる | [@fofrAI](https://x.com/fofrAI/status/2130355228239122825) |
+| <a href="cases/products-and-branding/yuzu-can-label/README.ja.md"><img src="cases/products-and-branding/yuzu-can-label/preview.webp" width="230" alt="作者の比較動画から Nano Banana 3 側を抜粋。3つの分離素材と再配色した缶。"></a> | [**ゆずソーダ缶のラベルをレイヤーごとに配色**](cases/products-and-branding/yuzu-can-label/README.ja.md)<br><em>参照画像から生成・編集</em><br>缶の画像 → 缶・ラベル・果実を分離 → HEXカラーで再構成 | [@Intelligence_ai](https://x.com/Intelligence_ai/status/2130405887844164092) |
+
+<a id="category-layers-and-cutouts"></a>
+
+## レイヤーと切り抜き
+
+| プレビュー | ワークフロー | 出典 |
+| --- | --- | --- |
+| <a href="cases/layers-and-cutouts/waterfront-parallax/README.ja.md"><img src="cases/layers-and-cutouts/waterfront-parallax/preview.webp" width="230" alt="元の街並み、補完した背景、切り出した前景の被写体。"></a> | [**水辺の写真を4層の視差素材に**](cases/layers-and-cutouts/waterfront-parallax/README.ja.md)<br><em>参照画像から生成・編集</em><br>街の写真 → 奥行き別に4層に分離 → 重ねて視差を確認 | [@aloneyue1988](https://x.com/aloneyue1988/status/2130509825062871158) |
+| <a href="cases/layers-and-cutouts/reflective-fashion-layers/README.ja.md"><img src="cases/layers-and-cutouts/reflective-fashion-layers/preview.webp" width="230" alt="ファッションポートレートと、作者が分離した2つの要素。"></a> | [**反射を含むファッション写真を分解**](cases/layers-and-cutouts/reflective-fashion-layers/README.ja.md)<br><em>参照画像から生成・編集</em><br>ポートレート → 人物と効果を分離 → 輪郭を確認 | [@ximanuki](https://x.com/ximanuki/status/2130356721843573015)<br>[元画像のプロンプト](https://x.com/ximanuki/status/2130357213575496177) |
+| <a href="cases/layers-and-cutouts/comic-cover-layers/README.ja.md"><img src="cases/layers-and-cutouts/comic-cover-layers/preview.webp" width="230" alt="元の表紙、分離した人物、切り出したタイトル。"></a> | [**漫画の表紙を絵と文字に分ける**](cases/layers-and-cutouts/comic-cover-layers/README.ja.md)<br><em>参照画像から生成・編集</em><br>表紙 → 背景・人物・タイトルを分離 → 重ね直す | [@jiro_favorite](https://x.com/jiro_favorite/status/2130514792804974691) |
+| <a href="cases/layers-and-cutouts/seed-instance-mask/README.ja.md"><img src="cases/layers-and-cutouts/seed-instance-mask/preview.webp" width="230" alt="元のザクロ写真と粒ごとに色分けしたマスク。"></a> | [**ザクロの粒をひと粒ずつ色分けする**](cases/layers-and-cutouts/seed-instance-mask/README.ja.md)<br><em>参照画像から生成・編集</em><br>果実の写真 → 粒を個別に識別 → 単色マスク | [@pratishhhhh](https://x.com/pratishhhhh/status/2130380879981924682) |
+| <a href="cases/layers-and-cutouts/letterform-depth-map/README.ja.md"><img src="cases/layers-and-cutouts/letterform-depth-map/preview.webp" width="230" alt="作者の完成画像では文字の輪郭が崖になっています。"></a> | [**文字の形を峡谷にする**](cases/layers-and-cutouts/letterform-depth-map/README.ja.md)<br><em>テキストから画像を生成 → 参照画像から生成・編集</em><br>立体文字 → 深度マップを反転 → 峡谷の地形 | [@fofrAI](https://x.com/fofrAI/status/2130455749734363175) |
+| <a href="cases/layers-and-cutouts/illustrated-face-layers/README.ja.md"><img src="cases/layers-and-cutouts/illustrated-face-layers/preview.webp" width="230" alt="作者の Flow デモから、パーツを重ねた状態と広げた状態の2コマ。"></a> | [**イラストの顔を7つのレイヤーに分ける**](cases/layers-and-cutouts/illustrated-face-layers/README.ja.md)<br><em>参照画像から生成・編集</em><br>キャラクターの正面像 → 7層に分離 → 前髪の下の額を確認 | [@AIiswonder](https://x.com/AIiswonder/status/2130446073261179064) |
+| <a href="cases/layers-and-cutouts/translucent-ghost/README.ja.md"><img src="cases/layers-and-cutouts/translucent-ghost/preview.webp" width="230" alt="作者の同じゴースト素材をアイボリーと濃紺の背景に重ねた比較。"></a> | [**半透明の輪郭を持つゴースト**](cases/layers-and-cutouts/translucent-ghost/README.ja.md)<br><em>テキストから画像を生成</em><br>姿を指定 → 透過PNGを出力 → 明暗2色の背景で確認 | [@photonstorm](https://x.com/photonstorm/status/2130348942789390559)<br>[作者のプロンプト集](https://nano-banana-3.sixfingerpunch.com/) |
+
+<a id="category-characters-and-game-assets"></a>
+
+## キャラクターとゲーム素材
+
+| プレビュー | ワークフロー | 出典 |
+| --- | --- | --- |
+| <a href="cases/characters-and-game-assets/bird-sprite-sheet/README.ja.md"><img src="cases/characters-and-game-assets/bird-sprite-sheet/preview.webp" width="230" alt="作者のショウジョウコウカンチョウのスプライトシートと、その下に配置されたスペクトログラム。"></a> | [**効果音の手がかり付き鳥のスプライトシート**](cases/characters-and-game-assets/bird-sprite-sheet/README.ja.md)<br><em>テキストから画像を生成</em><br>動作を指定 → 9コマのスプライト → 音のスペクトログラム | [@fofrAI](https://x.com/fofrAI/status/2130742061485711704)<br>[作者が返信で公開したプロンプト](https://x.com/fofrAI/status/2130742065646682340) |
+| <a href="cases/characters-and-game-assets/four-style-creature/README.ja.md"><img src="cases/characters-and-game-assets/four-style-creature/preview.webp" width="230" alt="同じ砂漠のヘビを4通りの画風で描いた作例。"></a> | [**砂漠の生き物を4つの画風で描く**](cases/characters-and-game-assets/four-style-creature/README.ja.md)<br><em>テキストから画像を生成</em><br>生き物の設定 → 4通りに描画 → 並べて比較 | [@aditya4f](https://x.com/aditya4f/status/2130361532446081089) |
+| <a href="cases/characters-and-game-assets/miniature-double/README.ja.md"><img src="cases/characters-and-game-assets/miniature-double/preview.webp" width="230" alt="同じ作業台にいる仕立て職人と小さな分身。"></a> | [**小さな自分の服を仕立てる職人**](cases/characters-and-game-assets/miniature-double/README.ja.md)<br><em>テキストから画像を生成</em><br>人物を設定 → ミニチュアの分身 → 作業台の風景 | [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) |
+| <a href="cases/characters-and-game-assets/rainy-store-film-still/README.ja.md"><img src="cases/characters-and-game-assets/rainy-store-film-still/preview.webp" width="230" alt="作者が比較の2枚目を Nano Banana 3 の出力と明記しています。"></a> | [**雨上がりのコンビニをアニメ映画のワンシーンに**](cases/characters-and-game-assets/rainy-store-film-still/README.ja.md)<br><em>テキストから画像を生成</em><br>場面設定 → 手の動作 → アニメの一場面 | [@cwww2332](https://x.com/cwww2332/status/2130448002989064531) |
+| <a href="cases/characters-and-game-assets/sunset-character-strip/README.ja.md"><img src="cases/characters-and-game-assets/sunset-character-strip/preview.webp" width="230" alt="横長の5カットを縦に積んだ連作。"></a> | [**夕暮れの人物を5つのカットで追う**](cases/characters-and-game-assets/sunset-character-strip/README.ja.md)<br><em>テキストから画像を生成</em><br>人物設定 → 5通りの構図 → 縦長の連作 | [@harboriis](https://x.com/harboriis/status/2130532836033851774) |
+
+## 自分の画像に合わせて調整する
+
+人物写真では、変更する内容の前に残したい特徴を書きます。例：“Keep the sitter’s face, haircut and earrings. Move the portrait from the studio to a window seat at a café.”
+
+ポスターでは、差し替える文字列を引用符で囲み、位置を指定します。例：“Replace the top headline with ‘NIGHT MARKET’. Keep the line breaks, margins and illustration.”
+
+連作では、気に入った1枚を次の編集の参照画像にし、一度にひとつずつ変更します。
+
+## SeeAPI の関連ワークフロー
+
+- 手元の写真を再照明したり、物を消したり、文字を加えたりする手順は、[編集前後を比較できる Nano Banana の作例集](https://github.com/SeeAPI/nano-banana-prompts-for-image-editing)で紹介しています。
+- 同じアイデアを別のモデルで試すなら、[GPT Image 2.5 プロンプト集](https://github.com/SeeAPI/awesome-gpt-image-2.5-prompts)もご覧ください。
+
+## クレジットと作例の推薦
+
+プレビューは各作例に記載した作者の作品です。詳細ページに元の投稿とプロンプトの出典を記載しています。推薦したい作例やクレジットの訂正は[こちら](https://github.com/SeeAPI/nano-banana-3-prompts/issues/new)へ。作例の推薦には投稿のリンクと見どころを添えてください。
+
+SeeAPI が作成したプロンプトと解説は CC BY 4.0 で提供しています。第三者のプロンプトと画像には各権利者の条件が適用されます。[ライセンスとクレジット](LICENSE.md)
+
+[カテゴリに戻る](#categories)

@@ -2,6 +2,8 @@
 
 ![SeeAPI’s Nano Banana 3 Prompts cover with a fashion portrait, a banana poster, a citrus soda label, a translucent ghost and layered character art.](assets/nano-banana-3-prompts-cover.webp)
 
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
+
 Explore image generation and editing workflows curated by SeeAPI. Start with the preview, follow the steps, and adapt the prompt to your own image.
 
 ## What’s new in Nano Banana 3

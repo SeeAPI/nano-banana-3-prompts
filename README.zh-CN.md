@@ -1,0 +1,116 @@
+# Nano Banana 3 提示词集 🍌
+
+![SeeAPI 的 Nano Banana 3 提示词集封面](assets/nano-banana-3-prompts-cover.webp)
+
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · [Español](README.es.md)
+
+从预览图开始，按步骤试用 SeeAPI 整理的图像生成与编辑案例，再把提示词调整为自己的主题。所有可复制的提示词均保留英文原文。
+
+## Nano Banana 3 的更新
+
+这一代模型能更精细地控制单个元素，也更容易在连续编辑中保持人物、产品和版式一致。
+
+| 功能 | 可以怎样使用 |
+| --- | --- |
+| 图层拆分 | 把海报拆成标题、产品和背景。移动产品时，模型会补全被遮挡的区域。 |
+| 透明 PNG | 直接生成透明底贴纸，或从照片中提取主体，叠放到新的背景上。 |
+| 局部编辑 | 用指定的 HEX 色值给耳机的皮革换色，或只替换海报标题并保留排版。 |
+| 主体一致性 | 从棚拍人像出发，改变服装和场景，让模特在不同画面中仍然可辨。 |
+| 放大至 8K | 先以原生 1K 或 2K 分辨率生成，再按需要放大到 4K 或 8K。 |
+
+[Google 模型介绍](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [SeeAPI 输出设置](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
+
+> 在 [SeeAPI 图像生成器](https://nanobanana.seeapi.com/) 试试这些提示词。限时活动期间，选择 SeeAPI 服务商，生成只需通常一半的积分，适用于所有付费套餐和一次性积分包。[活动详情](https://www.seeapi.com/pricing/) · [API 文档](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
+
+<a id="categories"></a>
+
+## 按类别浏览
+
+共 5 类、29 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+
+[人像 (5)](#category-portraits) · [海报与字体排版 (6)](#category-posters-and-typography) · [产品与品牌 (6)](#category-products-and-branding) · [图层与抠图 (7)](#category-layers-and-cutouts) · [角色与游戏素材 (5)](#category-characters-and-game-assets)
+
+<a id="category-portraits"></a>
+
+## 人像
+
+| 预览 | 工作流 | 来源 |
+| --- | --- | --- |
+| <a href="cases/portraits/studio-to-cafe/README.zh-CN.md"><img src="cases/portraits/studio-to-cafe/preview.webp" width="230" alt="同一位模特先穿蓝色刺绣服装在棚内拍摄，再穿黄色服装坐在咖啡馆。"></a> | [**从影棚到咖啡馆的同一位模特**](cases/portraits/studio-to-cafe/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>生成棚拍肖像 → 作为参考 → 咖啡馆换景 | [@KhanWasdn](https://x.com/KhanWasdn/status/2130537541254390147) |
+| <a href="cases/portraits/midnight-kitchen/README.zh-CN.md"><img src="cases/portraits/midnight-kitchen/preview.webp" width="230" alt="作者对比帖中的第一张图，用一盏暖灯照亮面部。"></a> | [**一盏灯下的厨房肖像**](cases/portraits/midnight-kitchen/README.zh-CN.md)<br><em>图生图</em><br>上传人像 → 单灯侧光 → 暗调特写 | [@ozansihay](https://x.com/ozansihay/status/2130337478460469424) |
+| <a href="cases/portraits/four-expressions/README.zh-CN.md"><img src="cases/portraits/four-expressions/preview.webp" width="230" alt="四格棚拍肖像的造型一致，表情各不相同。"></a> | [**同一位模特的四种表情**](cases/portraits/four-expressions/README.zh-CN.md)<br><em>文生图</em><br>设定模特 → 指定四种表情 → 排成四宫格 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130516889487200373) |
+| <a href="cases/portraits/trail-to-studio/README.zh-CN.md"><img src="cases/portraits/trail-to-studio/preview.webp" width="230" alt="左为户外参考照，右为棚拍效果。"></a> | [**把登山照改成棚拍人像**](cases/portraits/trail-to-studio/README.zh-CN.md)<br><em>图生图</em><br>户外参考照 → 调整姿势和灯光 → 棚拍人像 | [@RockGrokAI](https://x.com/RockGrokAI/status/2130403291700043943) |
+| <a href="cases/portraits/snowy-palace/README.zh-CN.md"><img src="cases/portraits/snowy-palace/preview.webp" width="230" alt="作者标明，这张全身雪景肖像是对比帖中的第三张，由 Nano Banana 3 生成。"></a> | [**故宫雪中的红色马面裙**](cases/portraits/snowy-palace/README.zh-CN.md)<br><em>文生图</em><br>描述衣裙 → 朱墙取景 → 全身人像 | [@0xbawan](https://x.com/0xbawan/status/2130481639793033574) |
+
+<a id="category-posters-and-typography"></a>
+
+## 海报与字体排版
+
+| 预览 | 工作流 | 来源 |
+| --- | --- | --- |
+| <a href="cases/posters-and-typography/risograph-city/README.zh-CN.md"><img src="cases/posters-and-typography/risograph-city/preview.webp" width="230" alt="哑光纸书页上的城市街景插画。"></a> | [**双色孔版印刷的城市跨页**](cases/posters-and-typography/risograph-city/README.zh-CN.md)<br><em>文生图</em><br>选街景 → 双色套印 → 书籍跨页 | [@offxaii](https://x.com/offxaii/status/2130545211311030473) |
+| <a href="cases/posters-and-typography/station-qr-poster/README.zh-CN.md"><img src="cases/posters-and-typography/station-qr-poster/preview.webp" width="230" alt="伦敦地铁站台上的黄色香蕉广告。"></a> | [**带二维码的地铁站海报**](cases/posters-and-typography/station-qr-poster/README.zh-CN.md)<br><em>文生图</em><br>填入网址 → 设计海报 → 放入站台场景 | [@fofrAI](https://x.com/fofrAI/status/2130366047903740068) |
+| <a href="cases/posters-and-typography/negative-space-poster/README.zh-CN.md"><img src="cases/posters-and-typography/negative-space-poster/preview.webp" width="230" alt="用重叠轮廓组成的平面海报。"></a> | [**用一个轮廓呈现两个主体**](cases/posters-and-typography/negative-space-poster/README.zh-CN.md)<br><em>文生图</em><br>选择相关主体 → 共用轮廓 → 负空间海报 | [@Gdgtify](https://x.com/Gdgtify/status/2130524590753648762) |
+| <a href="cases/posters-and-typography/fictional-metro-map/README.zh-CN.md"><img src="cases/posters-and-typography/fictional-metro-map/preview.webp" width="230" alt="自由城地铁图，带海岸线和线路图例。"></a> | [**虚构城市的地铁线路图**](cases/posters-and-typography/fictional-metro-map/README.zh-CN.md)<br><em>文生图</em><br>设定城区 → 绘制线路 → 标注站点 | [@thelensofpeet](https://x.com/thelensofpeet/status/2130389700317721013) |
+| <a href="cases/posters-and-typography/landmark-poster/README.zh-CN.md"><img src="cases/posters-and-typography/landmark-poster/preview.webp" width="230" alt="一张纸上的两幅上海景观，照片下方配有微缩建筑插画。"></a> | [**把地标照片和微缩插画放在同一张海报上**](cases/posters-and-typography/landmark-poster/README.zh-CN.md)<br><em>图生图</em><br>地标照片 → 微缩插画 → 添加地名 | [@jixinzi](https://x.com/jixinzi/status/2130537025724142051)<br>[作者的提示词](https://x.com/jixinzi/status/2130537429102915839) |
+| <a href="cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md"><img src="cases/posters-and-typography/masked-keyboard-poster/preview.webp" width="230" alt="从左至右是 Rohit Ghumare 实验中的 LAUNCH 原海报、遮罩和换上新键盘的结果。"></a> | [**用遮罩只替换海报中的键盘**](cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md)<br><em>图生图</em><br>海报和遮罩 → 替换键盘 → 对照标题与投影 | [@ghumare64](https://x.com/ghumare64/status/2130379021024116909)<br>[作者的提示词、遮罩和结果](https://rohitghumare.com/blog/nano-banana-3-in-practice/) |
+
+<a id="category-products-and-branding"></a>
+
+## 产品与品牌
+
+| 预览 | 工作流 | 来源 |
+| --- | --- | --- |
+| <a href="cases/products-and-branding/collectors-card/README.zh-CN.md"><img src="cases/products-and-branding/collectors-card/preview.webp" width="230" alt="同一张酒红色卡片的正面、低角度和细节特写。"></a> | [**从三个角度展示收藏卡**](cases/products-and-branding/collectors-card/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>品牌名 → 正面图 → 低角度与细节特写 | [@AmirMushich](https://x.com/AmirMushich/status/2130392121224081425)<br>[正面图提示词](https://x.com/AmirMushich/status/2130392126273867793) |
+| <a href="cases/products-and-branding/headphone-colorway/README.zh-CN.md"><img src="cases/products-and-branding/headphone-colorway/preview.webp" width="230" alt="作者将米色与橙色耳机皮革并排展示。"></a> | [**只给耳机的皮革部分换色**](cases/products-and-branding/headphone-colorway/README.zh-CN.md)<br><em>图生图</em><br>产品照 → 选中皮革 → 指定 HEX 色值 | [@maobao_ai](https://x.com/maobao_ai/status/2130511732489797776) |
+| <a href="cases/products-and-branding/industrial-detail/README.zh-CN.md"><img src="cases/products-and-branding/industrial-detail/preview.webp" width="230" alt="紧贴表壳曲线拍摄的腕表表冠。"></a> | [**产品标志性细节的微距特写**](cases/products-and-branding/industrial-detail/README.zh-CN.md)<br><em>文生图</em><br>指定产品 → 选取标志性部件 → 微距构图 | [@AmirMushich](https://x.com/AmirMushich/status/2130427864667615647)<br>[作者的提示词](https://x.com/AmirMushich/status/2130427869902033290) |
+| <a href="cases/products-and-branding/drink-identity-board/README.zh-CN.md"><img src="cases/products-and-branding/drink-identity-board/preview.webp" width="230" alt="以同一款罐装饮料制作的 ZIP 品牌视觉板和产品海报。"></a> | [**能量饮料品牌视觉板**](cases/products-and-branding/drink-identity-board/README.zh-CN.md)<br><em>文生图</em><br>品牌设定 → 视觉板 → 罐身样机 | [@Bohsco](https://x.com/Bohsco/status/2130507611695092069)<br>[作者的提示词](https://x.com/Bohsco/status/2130507867853590793) |
+| <a href="cases/products-and-branding/recursive-record-sleeve/README.zh-CN.md"><img src="cases/products-and-branding/recursive-record-sleeve/preview.webp" width="230" alt="顾客、唱片箱和封套再次出现在唱片封面中。"></a> | [**唱片封套中的同一张封套**](cases/products-and-branding/recursive-record-sleeve/README.zh-CN.md)<br><em>文生图</em><br>唱片店场景 → 封面嵌套 → 对齐姿势与角度 | [@fofrAI](https://x.com/fofrAI/status/2130355228239122825) |
+| <a href="cases/products-and-branding/yuzu-can-label/README.zh-CN.md"><img src="cases/products-and-branding/yuzu-can-label/preview.webp" width="230" alt="截自作者对比演示中 Nano Banana 3 一侧：三个拆分素材和重新配色后的罐身。"></a> | [**给柚子汽水罐标签分层配色**](cases/products-and-branding/yuzu-can-label/README.zh-CN.md)<br><em>图生图</em><br>参考罐身 → 拆出标签和水果 → 按 HEX 色值重组 | [@Intelligence_ai](https://x.com/Intelligence_ai/status/2130405887844164092) |
+
+<a id="category-layers-and-cutouts"></a>
+
+## 图层与抠图
+
+| 预览 | 工作流 | 来源 |
+| --- | --- | --- |
+| <a href="cases/layers-and-cutouts/waterfront-parallax/README.zh-CN.md"><img src="cases/layers-and-cutouts/waterfront-parallax/preview.webp" width="230" alt="原始街景、补全的背景和分离出的前景主体。"></a> | [**把水岸照片拆成四层视差素材**](cases/layers-and-cutouts/waterfront-parallax/README.zh-CN.md)<br><em>图生图</em><br>街景照片 → 四个景深层 → 叠加出视差 | [@aloneyue1988](https://x.com/aloneyue1988/status/2130509825062871158) |
+| <a href="cases/layers-and-cutouts/reflective-fashion-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/reflective-fashion-layers/preview.webp" width="230" alt="时装肖像旁边是作者拆出的两个独立元素。"></a> | [**拆分时装肖像中的人物与反光**](cases/layers-and-cutouts/reflective-fashion-layers/README.zh-CN.md)<br><em>图生图</em><br>时装肖像 → 分离人物与特效 → 检查图层边缘 | [@ximanuki](https://x.com/ximanuki/status/2130356721843573015)<br>[底图提示词](https://x.com/ximanuki/status/2130357213575496177) |
+| <a href="cases/layers-and-cutouts/comic-cover-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/comic-cover-layers/preview.webp" width="230" alt="原始封面、单独的人物和单独的标题图案。"></a> | [**把漫画封面拆成插画和标题**](cases/layers-and-cutouts/comic-cover-layers/README.zh-CN.md)<br><em>图生图</em><br>漫画封面 → 分出背景、人物、标题 → 叠回原位 | [@jiro_favorite](https://x.com/jiro_favorite/status/2130514792804974691) |
+| <a href="cases/layers-and-cutouts/seed-instance-mask/README.zh-CN.md"><img src="cases/layers-and-cutouts/seed-instance-mask/preview.webp" width="230" alt="石榴原照和给每颗籽粒着色的遮罩。"></a> | [**给每颗石榴籽分配一种颜色**](cases/layers-and-cutouts/seed-instance-mask/README.zh-CN.md)<br><em>图生图</em><br>水果照片 → 识别单颗籽粒 → 生成纯色遮罩 | [@pratishhhhh](https://x.com/pratishhhhh/status/2130380879981924682) |
+| <a href="cases/layers-and-cutouts/letterform-depth-map/README.zh-CN.md"><img src="cases/layers-and-cutouts/letterform-depth-map/preview.webp" width="230" alt="作者的最终风景图中，字形变成了峭壁。"></a> | [**把一个单词雕成峡谷**](cases/layers-and-cutouts/letterform-depth-map/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>立体字 → 反转深度图 → 峡谷地貌 | [@fofrAI](https://x.com/fofrAI/status/2130455749734363175) |
+| <a href="cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/illustrated-face-layers/preview.webp" width="230" alt="作者 Flow 演示中的两帧：角色部件先叠放，再逐层展开。"></a> | [**把插画角色的脸拆成七层**](cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md)<br><em>图生图</em><br>角色肖像 → 七个对齐图层 → 显露刘海下的额头 | [@AIiswonder](https://x.com/AIiswonder/status/2130446073261179064) |
+| <a href="cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md"><img src="cases/layers-and-cutouts/translucent-ghost/preview.webp" width="230" alt="同一份幽灵素材分别叠在米白和深蓝底色上，以便比较半透明边缘。"></a> | [**边缘半透明的幽灵**](cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md)<br><em>文生图</em><br>描述幽灵 → 输出透明 PNG → 在深浅底色上检查 | [@photonstorm](https://x.com/photonstorm/status/2130348942789390559)<br>[作者的提示词集](https://nano-banana-3.sixfingerpunch.com/) |
+
+<a id="category-characters-and-game-assets"></a>
+
+## 角色与游戏素材
+
+| 预览 | 工作流 | 来源 |
+| --- | --- | --- |
+| <a href="cases/characters-and-game-assets/bird-sprite-sheet/README.zh-CN.md"><img src="cases/characters-and-game-assets/bird-sprite-sheet/preview.webp" width="230" alt="作者的红雀动作序列图，下方附有频谱图。"></a> | [**带音效提示的鸟类动作序列**](cases/characters-and-game-assets/bird-sprite-sheet/README.zh-CN.md)<br><em>文生图</em><br>描述动作 → 九帧精灵图 → 配套频谱图 | [@fofrAI](https://x.com/fofrAI/status/2130742061485711704)<br>[作者回复中的提示词](https://x.com/fofrAI/status/2130742065646682340) |
+| <a href="cases/characters-and-game-assets/four-style-creature/README.zh-CN.md"><img src="cases/characters-and-game-assets/four-style-creature/preview.webp" width="230" alt="同一条沙漠蛇的四种风格。"></a> | [**用四种画风表现同一种沙漠生物**](cases/characters-and-game-assets/four-style-creature/README.zh-CN.md)<br><em>文生图</em><br>描述生物 → 四种画风 → 并排比较 | [@aditya4f](https://x.com/aditya4f/status/2130361532446081089) |
+| <a href="cases/characters-and-game-assets/miniature-double/README.zh-CN.md"><img src="cases/characters-and-game-assets/miniature-double/preview.webp" width="230" alt="裁缝和迷你分身坐在同一张工作台旁。"></a> | [**给迷你版自己做衣服的裁缝**](cases/characters-and-game-assets/miniature-double/README.zh-CN.md)<br><em>文生图</em><br>设定人物 → 缩小分身 → 裁缝工作台 | [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) |
+| <a href="cases/characters-and-game-assets/rainy-store-film-still/README.zh-CN.md"><img src="cases/characters-and-game-assets/rainy-store-film-still/preview.webp" width="230" alt="作者标明，对比图中的第二张是 Nano Banana 3 的输出。"></a> | [**雨后便利店的动画电影剧照**](cases/characters-and-game-assets/rainy-store-film-still/README.zh-CN.md)<br><em>文生图</em><br>设定场景 → 描述人物动作 → 生成动画剧照 | [@cwww2332](https://x.com/cwww2332/status/2130448002989064531) |
+| <a href="cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md"><img src="cases/characters-and-game-assets/sunset-character-strip/preview.webp" width="230" alt="五个横向镜头从上到下排列成纵向组图。"></a> | [**同一人物的五格落日肖像**](cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md)<br><em>文生图</em><br>设定人物 → 五种取景 → 纵向组图 | [@harboriis](https://x.com/harboriis/status/2130532836033851774) |
+
+## 把提示词用在自己的图片上
+
+做人像编辑时，先写要保留的特征，再写修改目标。例如 “Keep the sitter’s face, haircut and earrings. Move the portrait from the studio to a window seat at a café.”
+
+改海报时，把新标题放在引号里，指明位置。例如 “Replace the top headline with ‘NIGHT MARKET’. Keep the line breaks, margins and illustration.”
+
+做系列图时，把满意的上一张作为下一轮参考，一次只改一个细节。
+
+## 更多 SeeAPI 工作流
+
+- 给已有照片重新布光、移除物体或添加文字，可参考[有前后对照的 Nano Banana 图像编辑案例](https://github.com/SeeAPI/nano-banana-prompts-for-image-editing)。
+- 想用其他模型尝试同一创意，可浏览 [GPT Image 2.5 提示词集](https://github.com/SeeAPI/awesome-gpt-image-2.5-prompts)。
+
+## 署名与建议
+
+预览图来自各案例注明的创作者。详情页链接到原帖，并注明提示词归属。欢迎附上原帖和推荐理由，[推荐案例或更正署名](https://github.com/SeeAPI/nano-banana-3-prompts/issues/new)。
+
+SeeAPI 的原创提示词和工作流说明采用 CC BY 4.0。第三方提示词和图片沿用各自权利人的条款。[许可与署名](LICENSE.md)
+
+[返回分类](#categories)
