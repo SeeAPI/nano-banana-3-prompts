@@ -4,7 +4,17 @@ Explore image generation and editing workflows curated by SeeAPI. Start with the
 
 ## What’s new in Nano Banana 3
 
-Google’s Nano Banana 3 gives you finer control over individual objects than earlier Nano Banana models and keeps subjects and layouts more consistent across edits. On a product poster, for example, you can recolor the headphones using a hex code, revise the headline in a second pass, then extract the headphones on a transparent background. The model can also split a flat image into layers and fill in the background behind an object. [Google’s model announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+Nano Banana 3 gives you more control over individual parts of an image and keeps faces, products, and layouts more consistent across edits.
+
+| Capability | What you can do |
+| --- | --- |
+| **Split an image into layers** | Separate a poster into its headline, product, and background. Move the product, and the model fills in the area it covered. |
+| **Create transparent PNGs** | Generate a sticker on a transparent background or cut a subject out of a photo. Place the resulting PNG over a new background. |
+| **Edit one detail at a time** | Change just the leather on a pair of headphones to a specific hex color, or replace a headline while keeping the poster layout. |
+| **Keep a subject consistent** | Start with a studio portrait, then change the outfit and setting while keeping the sitter’s face recognizable across shots. |
+| **Upscale to 8K** | Generate at native 1K or 2K, then upscale the image to 4K or 8K for a larger export. |
+
+Google’s release notes cover the model’s editing features. The SeeAPI guide shows how to request a PNG with an alpha channel. [Google’s model announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [SeeAPI output settings](https://www.seeapi.com/docs/nano-banana-3/text-to-image/)
 
 > Try a prompt from the collection in the [SeeAPI image generator](https://nanobanana.seeapi.com/) for **half the usual credits** during this limited-time offer. Select the SeeAPI provider to use the offer with any paid plan or one-time credit pack.
 >
@@ -83,5 +93,16 @@ For a portrait, name what should stay the same before describing the edit. Try �
 For a poster, quote the exact text and identify its position. Try “Replace the top headline with ‘NIGHT MARKET’. Keep the line breaks, margins and illustration.”
 
 For a series, use the frame you like as the reference for the next edit. Change one detail at a time so you can see what each instruction does.
+
+## More workflows from SeeAPI
+
+- **Editing a photo you already have?** Find before-and-after examples for relighting a portrait, removing an object, or placing text on an image. [Nano Banana Image Editing Prompts](https://github.com/SeeAPI/nano-banana-prompts-for-image-editing)
+- **Trying the same idea with another model?** Explore generation and editing prompts for GPT Image 2.5. [GPT Image 2.5 Prompts](https://github.com/SeeAPI/awesome-gpt-image-2.5-prompts)
+
+## Credits & suggestions
+
+The previews come from the creators linked in each case. The case pages include SeeAPI’s adapted prompts and a link to the original post.
+
+Found a Nano Banana 3 workflow worth adding? Share the creator’s post and a line about what makes the result worth trying. [Suggest a case or credit correction](https://github.com/SeeAPI/nano-banana-3-prompts/issues/new)
 
 [Back to categories](#browse-by-category)
