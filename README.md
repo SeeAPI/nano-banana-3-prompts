@@ -109,4 +109,6 @@ The previews come from the creators linked in each case. The case pages include 
 
 Found a Nano Banana 3 workflow worth adding? Share the creator’s post and a line about what makes the result worth trying. [Suggest a case or credit correction](https://github.com/SeeAPI/nano-banana-3-prompts/issues/new)
 
+SeeAPI’s original prompts and workflow notes are licensed under CC BY 4.0. Third-party prompts and images remain subject to their rights holders’ terms. [License and attribution](LICENSE.md)
+
 [Back to categories](#browse-by-category)
