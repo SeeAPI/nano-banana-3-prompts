@@ -8,6 +8,8 @@
 
 Product photo → Select leather → Apply a HEX color
 
+*Image to Image*
+
 ## How to try it
 
 1. Upload a headphone photo with visible seams and metal hardware. Replace the color value if you want another colorway.

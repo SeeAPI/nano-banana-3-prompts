@@ -8,6 +8,8 @@
 
 Scene brief → Character gesture → Anime film still
 
+*Text to Image*
+
 ## How to try it
 
 1. Specify one small exchange and make clear what each hand is doing.

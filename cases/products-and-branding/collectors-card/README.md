@@ -8,6 +8,8 @@
 
 Brand name → Front view → Low angle → Detail
 
+*Text to Image → Image to Image*
+
 ## How to try it
 
 1. Choose a short brand name. Run each turn in the same conversation, using the front view as the reference for both follow-ups.

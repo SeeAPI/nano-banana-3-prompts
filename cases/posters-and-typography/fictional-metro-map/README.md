@@ -8,6 +8,8 @@
 
 City brief → Transit lines → Printed network map
 
+*Text to Image*
+
 ## How to try it
 
 1. List your districts, terminal stations and interchange names before running the prompt.

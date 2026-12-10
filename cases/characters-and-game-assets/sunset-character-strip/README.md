@@ -8,6 +8,8 @@
 
 Character description → Five framings → Vertical sequence
 
+*Text to Image*
+
 ## How to try it
 
 1. Choose three identity cues that remain visible at different distances, such as glasses, hair and a jacket.

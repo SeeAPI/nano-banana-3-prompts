@@ -8,6 +8,8 @@
 
 Landmark photograph → Miniature illustration → Captioned poster
 
+*Image to Image*
+
 ## How to try it
 
 1. Upload a view with a distinctive skyline. Replace the caption with the location name.

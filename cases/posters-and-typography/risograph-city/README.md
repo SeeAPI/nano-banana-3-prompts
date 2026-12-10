@@ -8,6 +8,8 @@
 
 City scene → Two-color illustration → Printed book spread
 
+*Text to Image*
+
 ## How to try it
 
 1. Choose a street scene and a short caption. Use one dark ink for the buildings and a second ink for accents.

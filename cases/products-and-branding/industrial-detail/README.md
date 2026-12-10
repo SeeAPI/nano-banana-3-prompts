@@ -8,6 +8,8 @@
 
 Product name → Choose a signature detail → Macro crop
 
+*Text to Image*
+
 ## How to try it
 
 1. Name a physical product and one detail that makes it recognizable, such as a winding crown or a stitched joint.

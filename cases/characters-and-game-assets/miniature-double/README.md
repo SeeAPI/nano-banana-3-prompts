@@ -8,6 +8,8 @@
 
 Character brief → Repeat at miniature scale → Workshop scene
 
+*Text to Image*
+
 ## How to try it
 
 1. Choose one identifiable garment and an action that makes the size difference obvious.

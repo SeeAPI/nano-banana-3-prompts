@@ -8,6 +8,8 @@
 
 Floating letters → Inverted depth map → Canyon landscape
 
+*Text to Image → Image to Image*
+
 ## How to try it
 
 1. Choose a short word with an identifiable silhouette. Keep the depth-map and landscape steps in the same conversation.

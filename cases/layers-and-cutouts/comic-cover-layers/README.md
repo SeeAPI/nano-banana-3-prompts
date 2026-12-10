@@ -8,6 +8,8 @@
 
 Comic cover → Background, characters and title → Recombine
 
+*Image to Image*
+
 ## How to try it
 
 1. Upload a flat cover where the title overlaps the illustration.

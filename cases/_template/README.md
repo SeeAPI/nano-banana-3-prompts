@@ -5,6 +5,8 @@
 ## Workflow
 [Input] → [Action] → [Result]
 
+*[Generation mode]*
+
 ## How to try it
 1. [Describe the starting image or text input.]
 2. [Give the first action and any setting that matters.]

@@ -8,6 +8,8 @@
 
 Motion brief → Nine sprite frames → Synchronized spectrogram
 
+*Text to Image*
+
 ## How to try it
 
 1. Start with a short, repeatable action. The source thread includes playback demos and a longer prompt written with Neon.

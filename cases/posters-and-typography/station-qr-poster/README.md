@@ -8,6 +8,8 @@
 
 Destination URL → Poster design → Station mockup
 
+*Text to Image*
+
 ## How to try it
 
 1. Replace [URL] with the destination you intend readers to open.

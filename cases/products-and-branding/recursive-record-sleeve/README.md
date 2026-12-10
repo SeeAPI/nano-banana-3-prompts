@@ -8,6 +8,8 @@
 
 Record shop scene → Repeat it on the sleeve → Align the nested image
 
+*Text to Image*
+
 ## How to try it
 
 1. Pick one distinctive item of clothing and a short label name that can recur in the artwork.

@@ -8,6 +8,8 @@
 
 Creature brief → Four rendering styles → Side-by-side study
 
+*Text to Image*
+
 ## How to try it
 
 1. Choose one creature and keep its pose and the ground line fixed for the set.

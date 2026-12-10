@@ -8,6 +8,8 @@
 
 Brand brief → Identity board → Packaging mockup
 
+*Text to Image*
+
 ## How to try it
 
 1. Choose a short name, two signature colors and a flavor before generating the board.

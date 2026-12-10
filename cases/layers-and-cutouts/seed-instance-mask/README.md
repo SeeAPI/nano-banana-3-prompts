@@ -8,6 +8,8 @@
 
 Fruit photo → Identify individual seeds → Flat-color mask
 
+*Image to Image*
+
 ## How to try it
 
 1. Upload a sharp overhead photograph with clearly separated objects.

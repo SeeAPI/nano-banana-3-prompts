@@ -8,6 +8,8 @@
 
 Street photo → Four aligned planes → Parallax stack
 
+*Image to Image*
+
 ## How to try it
 
 1. Upload a street photograph with a clear foreground. Replace the example objects with the corresponding objects from your scene.

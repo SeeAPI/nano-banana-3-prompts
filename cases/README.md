@@ -26,10 +26,10 @@ Give each case one home based on its main result. Add the category to the README
 
 ## Home page gallery
 
-Feature one case at the top. For an edit, show the input and output side by side. For a multi-step workflow, label the frames in order. Below the feature, use one table per category. Link the preview and case title to the case page.
+Group cases by category. For an edit, show the input and output side by side. Link the preview and case title to the case page. In the Workflow cell, put the title on the first line, the steps on the second, and the generation mode on the third. Use Text to Image for text-only input, Image to Image for a reference image, and Text to Image → Image to Image when later turns edit the generated image.
 
 | Preview | Workflow | Source |
 | --- | --- | --- |
-| Linked thumbnail or before-and-after pair | **Case title** · Input → Action → Result | Creator name linked to the original post. Add a direct prompt link when it appears in a reply. |
+| Linked thumbnail or before-and-after pair | **Case title**<br>Input → Action → Result<br><em>Generation mode</em> | Creator name linked to the original post. Add a direct prompt link when it appears in a reply. |
 
 Copy the [case template](_template/README.md) into the category directory to start a new case.

@@ -8,6 +8,8 @@
 
 Two related subjects → Shared contour → Editorial poster
 
+*Text to Image*
+
 ## How to try it
 
 1. Pick two subjects with a shared shape. The prompt below uses a bird’s wing and a folded envelope.

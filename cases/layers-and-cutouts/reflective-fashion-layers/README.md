@@ -8,6 +8,8 @@
 
 Fashion portrait → Separate model and effects → Inspect layer edges
 
+*Image to Image*
+
 ## How to try it
 
 1. Use a portrait with overlapping effects such as glass or reflections. The author also shares the prompt that produced the starting image.
