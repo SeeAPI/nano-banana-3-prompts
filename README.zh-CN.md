@@ -26,9 +26,9 @@
 
 ## 按类别浏览
 
-共 5 类、29 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+共 5 类、35 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
 
-[人像 (5)](#category-portraits) · [海报与字体排版 (6)](#category-posters-and-typography) · [产品与品牌 (6)](#category-products-and-branding) · [图层与抠图 (7)](#category-layers-and-cutouts) · [角色与游戏素材 (5)](#category-characters-and-game-assets)
+[人像 (5)](#category-portraits) · [海报与字体排版 (8)](#category-posters-and-typography) · [产品与品牌 (8)](#category-products-and-branding) · [图层与抠图 (7)](#category-layers-and-cutouts) · [角色与游戏素材 (7)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -54,6 +54,8 @@
 | <a href="cases/posters-and-typography/fictional-metro-map/README.zh-CN.md"><img src="cases/posters-and-typography/fictional-metro-map/preview.webp" width="230" alt="自由城地铁图，带海岸线和线路图例。"></a> | [**虚构城市的地铁线路图**](cases/posters-and-typography/fictional-metro-map/README.zh-CN.md)<br><em>文生图</em><br>设定城区 → 绘制线路 → 标注站点 | [@thelensofpeet](https://x.com/thelensofpeet/status/2130389700317721013) |
 | <a href="cases/posters-and-typography/landmark-poster/README.zh-CN.md"><img src="cases/posters-and-typography/landmark-poster/preview.webp" width="230" alt="一张纸上的两幅上海景观，照片下方配有微缩建筑插画。"></a> | [**把地标照片和微缩插画放在同一张海报上**](cases/posters-and-typography/landmark-poster/README.zh-CN.md)<br><em>图生图</em><br>地标照片 → 微缩插画 → 添加地名 | [@jixinzi](https://x.com/jixinzi/status/2130537025724142051)<br>[作者的提示词](https://x.com/jixinzi/status/2130537429102915839) |
 | <a href="cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md"><img src="cases/posters-and-typography/masked-keyboard-poster/preview.webp" width="230" alt="从左至右是 Rohit Ghumare 实验中的 LAUNCH 原海报、遮罩和换上新键盘的结果。"></a> | [**用遮罩只替换海报中的键盘**](cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md)<br><em>图生图</em><br>海报和遮罩 → 替换键盘 → 对照标题与投影 | [@ghumare64](https://x.com/ghumare64/status/2130379021024116909)<br>[作者的提示词、遮罩和结果](https://rohitghumare.com/blog/nano-banana-3-in-practice/) |
+| <a href="cases/posters-and-typography/city-travel-poster/README.zh-CN.md"><img src="cases/posters-and-typography/city-travel-poster/preview.webp" width="230" alt="纽约和伦敦两张海报，大桥和钟楼叠在蓝绿色的城市名大字前方。"></a> | [**输入城市名，生成复古旅行海报**](cases/posters-and-typography/city-travel-poster/README.zh-CN.md)<br><em>文生图</em><br>城市名 → 选定地标和街景 → 层次交叠的字体海报 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130931625492156466) |
+| <a href="cases/posters-and-typography/outfit-mood-board/README.zh-CN.md"><img src="cases/posters-and-typography/outfit-mood-board/preview.webp" width="230" alt="三张手账风情绪板，每张中间是一张全身穿搭照，四周是带标注的单品剪贴。"></a> | [**手账风穿搭情绪板**](cases/posters-and-typography/outfit-mood-board/README.zh-CN.md)<br><em>文生图</em><br>穿搭构想 → 全身照和单品剪贴 → 带标注的情绪板 | [@Sairah_0](https://x.com/Sairah_0/status/2130904585200103524) |
 
 <a id="category-products-and-branding"></a>
 
@@ -67,6 +69,8 @@
 | <a href="cases/products-and-branding/drink-identity-board/README.zh-CN.md"><img src="cases/products-and-branding/drink-identity-board/preview.webp" width="230" alt="以同一款罐装饮料制作的 ZIP 品牌视觉板和产品海报。"></a> | [**能量饮料品牌视觉板**](cases/products-and-branding/drink-identity-board/README.zh-CN.md)<br><em>文生图</em><br>品牌设定 → 视觉板 → 罐身样机 | [@Bohsco](https://x.com/Bohsco/status/2130507611695092069)<br>[作者的提示词](https://x.com/Bohsco/status/2130507867853590793) |
 | <a href="cases/products-and-branding/recursive-record-sleeve/README.zh-CN.md"><img src="cases/products-and-branding/recursive-record-sleeve/preview.webp" width="230" alt="顾客、唱片箱和封套再次出现在唱片封面中。"></a> | [**唱片封套中的同一张封套**](cases/products-and-branding/recursive-record-sleeve/README.zh-CN.md)<br><em>文生图</em><br>唱片店场景 → 封面嵌套 → 对齐姿势与角度 | [@fofrAI](https://x.com/fofrAI/status/2130355228239122825) |
 | <a href="cases/products-and-branding/yuzu-can-label/README.zh-CN.md"><img src="cases/products-and-branding/yuzu-can-label/preview.webp" width="230" alt="截自作者对比演示中 Nano Banana 3 一侧：三个拆分素材和重新配色后的罐身。"></a> | [**给柚子汽水罐标签分层配色**](cases/products-and-branding/yuzu-can-label/README.zh-CN.md)<br><em>图生图</em><br>参考罐身 → 拆出标签和水果 → 按 HEX 色值重组 | [@Intelligence_ai](https://x.com/Intelligence_ai/status/2130405887844164092) |
+| <a href="cases/products-and-branding/glass-object-series/README.zh-CN.md"><img src="cases/products-and-branding/glass-object-series/preview.webp" width="230" alt="初代 PlayStation、PlayStation 5 和 PSP 的透明玻璃版本，悬浮在同样的灰色背景上。"></a> | [**把任何物品复刻成透明玻璃**](cases/products-and-branding/glass-object-series/README.zh-CN.md)<br><em>文生图</em><br>物品名称 → 透明玻璃复刻 → 统一风格的棚拍系列 | [@egeberkina](https://x.com/egeberkina/status/2130610035050901701) |
+| <a href="cases/products-and-branding/brand-identity-grid/README.zh-CN.md"><img src="cases/products-and-branding/brand-identity-grid/preview.webp" width="230" alt="作者的 Léman Botanics 展示板，以 3 × 3 九宫格呈现标志、色板、包装、文具和应用界面。"></a> | [**九宫格品牌识别展示板**](cases/products-and-branding/brand-identity-grid/README.zh-CN.md)<br><em>文生图</em><br>品牌名和配色 → 九种识别应用 → 3 × 3 展示板 | [@azed_ai](https://x.com/azed_ai/status/2130711561324945765)<br>[作者的提示词](https://x.com/azed_ai/status/2130711566211264841) |
 
 <a id="category-layers-and-cutouts"></a>
 
@@ -93,6 +97,8 @@
 | <a href="cases/characters-and-game-assets/miniature-double/README.zh-CN.md"><img src="cases/characters-and-game-assets/miniature-double/preview.webp" width="230" alt="裁缝和迷你分身坐在同一张工作台旁。"></a> | [**给迷你版自己做衣服的裁缝**](cases/characters-and-game-assets/miniature-double/README.zh-CN.md)<br><em>文生图</em><br>设定人物 → 缩小分身 → 裁缝工作台 | [@aniyaintel](https://x.com/aniyaintel/status/2130526893984403503) |
 | <a href="cases/characters-and-game-assets/rainy-store-film-still/README.zh-CN.md"><img src="cases/characters-and-game-assets/rainy-store-film-still/preview.webp" width="230" alt="作者标明，对比图中的第二张是 Nano Banana 3 的输出。"></a> | [**雨后便利店的动画电影剧照**](cases/characters-and-game-assets/rainy-store-film-still/README.zh-CN.md)<br><em>文生图</em><br>设定场景 → 描述人物动作 → 生成动画剧照 | [@cwww2332](https://x.com/cwww2332/status/2130448002989064531) |
 | <a href="cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md"><img src="cases/characters-and-game-assets/sunset-character-strip/preview.webp" width="230" alt="五个横向镜头从上到下排列成纵向组图。"></a> | [**同一人物的五格落日肖像**](cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md)<br><em>文生图</em><br>设定人物 → 五种取景 → 纵向组图 | [@harboriis](https://x.com/harboriis/status/2130532836033851774) |
+| <a href="cases/characters-and-game-assets/character-turnaround-sheet/README.zh-CN.md"><img src="cases/characters-and-game-assets/character-turnaround-sheet/preview.webp" width="230" alt="戴护目镜、披藏青色斗篷的蒸汽朋克冒险者，分别从正面、侧面和背面展示。"></a> | [**游戏角色的正面、侧面和背面三视图**](cases/characters-and-game-assets/character-turnaround-sheet/README.zh-CN.md)<br><em>文生图</em><br>角色和服装清单 → 对齐的三个视角 → 角色三视图 | [@DeaglePc](https://x.com/DeaglePc/status/2130936331509592548)<br>[作者的提示词模板](https://x.com/DeaglePc/article/2130649097443144045) |
+| <a href="cases/characters-and-game-assets/pixel-platformer-level/README.zh-CN.md"><img src="cases/characters-and-game-assets/pixel-platformer-level/preview.webp" width="230" alt="系红围巾的像素小英雄站在长满苔藓的遗迹上，在紫色晚霞下望向发光的传送门。"></a> | [**16 位像素风横版关卡**](cases/characters-and-game-assets/pixel-platformer-level/README.zh-CN.md)<br><em>文生图</em><br>环境和主角 → 像素画规则 → 横版卷轴关卡 | [@DeaglePc](https://x.com/DeaglePc/status/2130936331509592548)<br>[作者的提示词模板](https://x.com/DeaglePc/article/2130649097443144045) |
 
 ## 把提示词用在自己的图片上
 
