@@ -26,9 +26,9 @@
 
 ## 按类别浏览
 
-共 5 类、35 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+共 5 类、43 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
 
-[人像 (5)](#category-portraits) · [海报与字体排版 (8)](#category-posters-and-typography) · [产品与品牌 (8)](#category-products-and-branding) · [图层与抠图 (7)](#category-layers-and-cutouts) · [角色与游戏素材 (7)](#category-characters-and-game-assets)
+[人像 (6)](#category-portraits) · [海报与字体排版 (11)](#category-posters-and-typography) · [产品与品牌 (10)](#category-products-and-branding) · [图层与抠图 (8)](#category-layers-and-cutouts) · [角色与游戏素材 (8)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -41,6 +41,7 @@
 | <a href="cases/portraits/four-expressions/README.zh-CN.md"><img src="cases/portraits/four-expressions/preview.webp" width="230" alt="四格棚拍肖像的造型一致，表情各不相同。"></a> | [**同一位模特的四种表情**](cases/portraits/four-expressions/README.zh-CN.md)<br><em>文生图</em><br>设定模特 → 指定四种表情 → 排成四宫格 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130516889487200373) |
 | <a href="cases/portraits/trail-to-studio/README.zh-CN.md"><img src="cases/portraits/trail-to-studio/preview.webp" width="230" alt="左为户外参考照，右为棚拍效果。"></a> | [**把登山照改成棚拍人像**](cases/portraits/trail-to-studio/README.zh-CN.md)<br><em>图生图</em><br>户外参考照 → 调整姿势和灯光 → 棚拍人像 | [@RockGrokAI](https://x.com/RockGrokAI/status/2130403291700043943) |
 | <a href="cases/portraits/snowy-palace/README.zh-CN.md"><img src="cases/portraits/snowy-palace/preview.webp" width="230" alt="作者标明，这张全身雪景肖像是对比帖中的第三张，由 Nano Banana 3 生成。"></a> | [**故宫雪中的红色马面裙**](cases/portraits/snowy-palace/README.zh-CN.md)<br><em>文生图</em><br>描述衣裙 → 朱墙取景 → 全身人像 | [@0xbawan](https://x.com/0xbawan/status/2130481639793033574) |
+| <a href="cases/portraits/winter-mountain-portrait/README.zh-CN.md"><img src="cases/portraits/winter-mountain-portrait/preview.webp" width="230" alt="金发挽成小髻的年轻女性，穿黑色拼灰粉色的冬季外套，站在飘雪中，身后是雪山。"></a> | [**飘雪山野中的冬季人像**](cases/portraits/winter-mountain-portrait/README.zh-CN.md)<br><em>文生图</em><br>人物和外套 → 雪山场景 → 户外品牌广告人像 | [@Ziha_ai](https://x.com/Ziha_ai/status/2133088317952717042) |
 
 <a id="category-posters-and-typography"></a>
 
@@ -56,6 +57,9 @@
 | <a href="cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md"><img src="cases/posters-and-typography/masked-keyboard-poster/preview.webp" width="230" alt="从左至右是 Rohit Ghumare 实验中的 LAUNCH 原海报、遮罩和换上新键盘的结果。"></a> | [**用遮罩只替换海报中的键盘**](cases/posters-and-typography/masked-keyboard-poster/README.zh-CN.md)<br><em>图生图</em><br>海报和遮罩 → 替换键盘 → 对照标题与投影 | [@ghumare64](https://x.com/ghumare64/status/2130379021024116909)<br>[作者的提示词、遮罩和结果](https://rohitghumare.com/blog/nano-banana-3-in-practice/) |
 | <a href="cases/posters-and-typography/city-travel-poster/README.zh-CN.md"><img src="cases/posters-and-typography/city-travel-poster/preview.webp" width="230" alt="纽约和伦敦两张海报，大桥和钟楼叠在蓝绿色的城市名大字前方。"></a> | [**输入城市名，生成复古旅行海报**](cases/posters-and-typography/city-travel-poster/README.zh-CN.md)<br><em>文生图</em><br>城市名 → 选定地标和街景 → 层次交叠的字体海报 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2130931625492156466) |
 | <a href="cases/posters-and-typography/outfit-mood-board/README.zh-CN.md"><img src="cases/posters-and-typography/outfit-mood-board/preview.webp" width="230" alt="三张手账风情绪板，每张中间是一张全身穿搭照，四周是带标注的单品剪贴。"></a> | [**手账风穿搭情绪板**](cases/posters-and-typography/outfit-mood-board/README.zh-CN.md)<br><em>文生图</em><br>穿搭构想 → 全身照和单品剪贴 → 带标注的情绪板 | [@Sairah_0](https://x.com/Sairah_0/status/2130904585200103524) |
+| <a href="cases/posters-and-typography/photo-to-chibi-diptych/README.zh-CN.md"><img src="cases/posters-and-typography/photo-to-chibi-diptych/preview.webp" width="230" alt="机场窗边的照片里有粉色行李箱和外带咖啡，下方是标题为“Ready for Takeoff!”的水彩 Q 版插画。"></a> | [**照片与 Q 版手账插画上下对照**](cases/posters-and-typography/photo-to-chibi-diptych/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 水彩 Q 版重绘 → 上下两格纪念图 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132057953473871894) |
+| <a href="cases/posters-and-typography/photo-to-symbol-poster/README.zh-CN.md"><img src="cases/posters-and-typography/photo-to-symbol-poster/preview.webp" width="230" alt="两张海报：毛茸茸的猫咪特写配几何猫咪符号；捧花拥抱的情侣配线条勾勒的抽象拥抱。"></a> | [**上半照片、下半抽象符号的海报**](cases/posters-and-typography/photo-to-symbol-poster/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 提炼几何符号 → 半照片半图形的海报 | [@Noray1_](https://x.com/Noray1_/status/2132183013186552267) |
+| <a href="cases/posters-and-typography/autumn-photo-collage/README.zh-CN.md"><img src="cases/posters-and-typography/autumn-photo-collage/preview.webp" width="230" alt="秋日四宫格拼贴：落叶上的酒红开衫和棕色牛仔裤、纸杯托里的咖啡和可颂、绿色长椅上的费尔岛袜子，以及铺满落叶的公园小径。"></a> | [**秋日四宫格照片拼贴**](cases/posters-and-typography/autumn-photo-collage/README.zh-CN.md)<br><em>文生图</em><br>穿搭和道具 → 同一天的四张照片 → Pinterest 风格拼贴 | [@Naiknelofar788](https://x.com/Naiknelofar788/status/2132000750179844294) |
 
 <a id="category-products-and-branding"></a>
 
@@ -71,6 +75,8 @@
 | <a href="cases/products-and-branding/yuzu-can-label/README.zh-CN.md"><img src="cases/products-and-branding/yuzu-can-label/preview.webp" width="230" alt="截自作者对比演示中 Nano Banana 3 一侧：三个拆分素材和重新配色后的罐身。"></a> | [**给柚子汽水罐标签分层配色**](cases/products-and-branding/yuzu-can-label/README.zh-CN.md)<br><em>图生图</em><br>参考罐身 → 拆出标签和水果 → 按 HEX 色值重组 | [@Intelligence_ai](https://x.com/Intelligence_ai/status/2130405887844164092) |
 | <a href="cases/products-and-branding/glass-object-series/README.zh-CN.md"><img src="cases/products-and-branding/glass-object-series/preview.webp" width="230" alt="初代 PlayStation、PlayStation 5 和 PSP 的透明玻璃版本，悬浮在同样的灰色背景上。"></a> | [**把任何物品复刻成透明玻璃**](cases/products-and-branding/glass-object-series/README.zh-CN.md)<br><em>文生图</em><br>物品名称 → 透明玻璃复刻 → 统一风格的棚拍系列 | [@egeberkina](https://x.com/egeberkina/status/2130610035050901701) |
 | <a href="cases/products-and-branding/brand-identity-grid/README.zh-CN.md"><img src="cases/products-and-branding/brand-identity-grid/preview.webp" width="230" alt="作者的 Léman Botanics 展示板，以 3 × 3 九宫格呈现标志、色板、包装、文具和应用界面。"></a> | [**九宫格品牌识别展示板**](cases/products-and-branding/brand-identity-grid/README.zh-CN.md)<br><em>文生图</em><br>品牌名和配色 → 九种识别应用 → 3 × 3 展示板 | [@azed_ai](https://x.com/azed_ai/status/2130711561324945765)<br>[作者的提示词](https://x.com/azed_ai/status/2130711566211264841) |
+| <a href="cases/products-and-branding/invented-product-campaign/README.zh-CN.md"><img src="cases/products-and-branding/invented-product-campaign/preview.webp" width="230" alt="三个虚构品牌的九宫格广告：POP 爆米花、MELT 巧克力牛奶和 CLUCK 鸡蛋。"></a> | [**九宫格虚构产品广告**](cases/products-and-branding/invented-product-campaign/README.zh-CN.md)<br><em>文生图</em><br>产品创意或留给模型 → 品牌、配色和九格画面 → 9:16 广告九宫格 | [@ShamsAmin56](https://x.com/ShamsAmin56/status/2131756527656857734)<br>[作者的提示词](https://x.com/ShamsAmin56/status/2131756536154468862) |
+| <a href="cases/products-and-branding/organic-nanotech-object/README.zh-CN.md"><img src="cases/products-and-branding/organic-nanotech-object/preview.webp" width="230" alt="由白色陶瓷板、镀铬机械和电路板重构的人类头骨，双眼发出蓝光，摆在白色实验室的机械臂之间。"></a> | [**把任何物品改造成有机纳米机械**](cases/products-and-branding/organic-nanotech-object/README.zh-CN.md)<br><em>文生图</em><br>物品名称 → 融合镀铬机械和电路 → 洁净实验室 3D 渲染 | [@RockGrokAI](https://x.com/RockGrokAI/status/2132943590972178867) |
 
 <a id="category-layers-and-cutouts"></a>
 
@@ -85,6 +91,7 @@
 | <a href="cases/layers-and-cutouts/letterform-depth-map/README.zh-CN.md"><img src="cases/layers-and-cutouts/letterform-depth-map/preview.webp" width="230" alt="作者的最终风景图中，字形变成了峭壁。"></a> | [**把一个单词雕成峡谷**](cases/layers-and-cutouts/letterform-depth-map/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>立体字 → 反转深度图 → 峡谷地貌 | [@fofrAI](https://x.com/fofrAI/status/2130455749734363175) |
 | <a href="cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/illustrated-face-layers/preview.webp" width="230" alt="作者 Flow 演示中的两帧：角色部件先叠放，再逐层展开。"></a> | [**把插画角色的脸拆成七层**](cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md)<br><em>图生图</em><br>角色肖像 → 七个对齐图层 → 显露刘海下的额头 | [@AIiswonder](https://x.com/AIiswonder/status/2130446073261179064) |
 | <a href="cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md"><img src="cases/layers-and-cutouts/translucent-ghost/preview.webp" width="230" alt="同一份幽灵素材分别叠在米白和深蓝底色上，以便比较半透明边缘。"></a> | [**边缘半透明的幽灵**](cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md)<br><em>文生图</em><br>描述幽灵 → 输出透明 PNG → 在深浅底色上检查 | [@photonstorm](https://x.com/photonstorm/status/2130348942789390559)<br>[作者的提示词集](https://nano-banana-3.sixfingerpunch.com/) |
+| <a href="cases/layers-and-cutouts/game-ui-layer-split/README.zh-CN.md"><img src="cases/layers-and-cutouts/game-ui-layer-split/preview.webp" width="230" alt="作者的幻灯片：像素风猫咪游戏的首页、在 Google Flow 里拆出的六个图层，以及透明背景上的像素猫插画。"></a> | [**把游戏首页拆成六个图层**](cases/layers-and-cutouts/game-ui-layer-split/README.zh-CN.md)<br><em>图生图</em><br>完成的 UI 稿 → 逐层写明内容 → 六个透明图层 | [@huawei6868](https://x.com/huawei6868/status/2132718067482337372) |
 
 <a id="category-characters-and-game-assets"></a>
 
@@ -99,6 +106,7 @@
 | <a href="cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md"><img src="cases/characters-and-game-assets/sunset-character-strip/preview.webp" width="230" alt="五个横向镜头从上到下排列成纵向组图。"></a> | [**同一人物的五格落日肖像**](cases/characters-and-game-assets/sunset-character-strip/README.zh-CN.md)<br><em>文生图</em><br>设定人物 → 五种取景 → 纵向组图 | [@harboriis](https://x.com/harboriis/status/2130532836033851774) |
 | <a href="cases/characters-and-game-assets/character-turnaround-sheet/README.zh-CN.md"><img src="cases/characters-and-game-assets/character-turnaround-sheet/preview.webp" width="230" alt="戴护目镜、披藏青色斗篷的蒸汽朋克冒险者，分别从正面、侧面和背面展示。"></a> | [**游戏角色的正面、侧面和背面三视图**](cases/characters-and-game-assets/character-turnaround-sheet/README.zh-CN.md)<br><em>文生图</em><br>角色和服装清单 → 对齐的三个视角 → 角色三视图 | [@DeaglePc](https://x.com/DeaglePc/status/2130936331509592548)<br>[作者的提示词模板](https://x.com/DeaglePc/article/2130649097443144045) |
 | <a href="cases/characters-and-game-assets/pixel-platformer-level/README.zh-CN.md"><img src="cases/characters-and-game-assets/pixel-platformer-level/preview.webp" width="230" alt="系红围巾的像素小英雄站在长满苔藓的遗迹上，在紫色晚霞下望向发光的传送门。"></a> | [**16 位像素风横版关卡**](cases/characters-and-game-assets/pixel-platformer-level/README.zh-CN.md)<br><em>文生图</em><br>环境和主角 → 像素画规则 → 横版卷轴关卡 | [@DeaglePc](https://x.com/DeaglePc/status/2130936331509592548)<br>[作者的提示词模板](https://x.com/DeaglePc/article/2130649097443144045) |
+| <a href="cases/characters-and-game-assets/pixel-sprite-walk-cycle/README.zh-CN.md"><img src="cases/characters-and-game-assets/pixel-sprite-walk-cycle/preview.webp" width="230" alt="作者的流程图：东京少女母版被改成赛博朋克黑客少女，再套上四个灰色行走白模，最后得到八帧行走动画。"></a> | [**从风格母版做出像素角色行走动画**](cases/characters-and-game-assets/pixel-sprite-walk-cycle/README.zh-CN.md)<br><em>图生图</em><br>风格母版 → 改人设，再套行走白模 → 八帧行走动画 | [@Cayden970207](https://x.com/Cayden970207/status/2131992017899303320)<br>[作者的模板和白模](https://github.com/cayden970207/nb3-pixel-character-craft) |
 
 ## 把提示词用在自己的图片上
 
