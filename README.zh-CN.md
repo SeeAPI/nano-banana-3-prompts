@@ -26,9 +26,9 @@
 
 ## 按类别浏览
 
-共 5 类、43 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+共 5 类、50 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
 
-[人像 (6)](#category-portraits) · [海报与字体排版 (11)](#category-posters-and-typography) · [产品与品牌 (10)](#category-products-and-branding) · [图层与抠图 (8)](#category-layers-and-cutouts) · [角色与游戏素材 (8)](#category-characters-and-game-assets)
+[人像 (7)](#category-portraits) · [海报与字体排版 (13)](#category-posters-and-typography) · [产品与品牌 (12)](#category-products-and-branding) · [图层与抠图 (10)](#category-layers-and-cutouts) · [角色与游戏素材 (8)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -42,6 +42,7 @@
 | <a href="cases/portraits/trail-to-studio/README.zh-CN.md"><img src="cases/portraits/trail-to-studio/preview.webp" width="230" alt="左为户外参考照，右为棚拍效果。"></a> | [**把登山照改成棚拍人像**](cases/portraits/trail-to-studio/README.zh-CN.md)<br><em>图生图</em><br>户外参考照 → 调整姿势和灯光 → 棚拍人像 | [@RockGrokAI](https://x.com/RockGrokAI/status/2130403291700043943) |
 | <a href="cases/portraits/snowy-palace/README.zh-CN.md"><img src="cases/portraits/snowy-palace/preview.webp" width="230" alt="作者标明，这张全身雪景肖像是对比帖中的第三张，由 Nano Banana 3 生成。"></a> | [**故宫雪中的红色马面裙**](cases/portraits/snowy-palace/README.zh-CN.md)<br><em>文生图</em><br>描述衣裙 → 朱墙取景 → 全身人像 | [@0xbawan](https://x.com/0xbawan/status/2130481639793033574) |
 | <a href="cases/portraits/winter-mountain-portrait/README.zh-CN.md"><img src="cases/portraits/winter-mountain-portrait/preview.webp" width="230" alt="金发挽成小髻的年轻女性，穿黑色拼灰粉色的冬季外套，站在飘雪中，身后是雪山。"></a> | [**飘雪山野中的冬季人像**](cases/portraits/winter-mountain-portrait/README.zh-CN.md)<br><em>文生图</em><br>人物和外套 → 雪山场景 → 户外品牌广告人像 | [@Ziha_ai](https://x.com/Ziha_ai/status/2133088317952717042) |
+| <a href="cases/portraits/snowy-forest-triptych/README.zh-CN.md"><img src="cases/portraits/snowy-forest-triptych/preview.webp" width="230" alt="上下三格照片，同一位穿黑大衣、围红围巾的女子在雪中松林：背影张开双臂、鼻尖落雪的特写、正面全身照。"></a> | [**同一人物的三联雪林写真**](cases/portraits/snowy-forest-triptych/README.zh-CN.md)<br><em>文生图</em><br>三格分镜描述 → 统一服装和长相 → 上下拼接的冬日拼贴 | [@Ziha_ai](https://x.com/Ziha_ai/status/2133499298793111922) |
 
 <a id="category-posters-and-typography"></a>
 
@@ -60,6 +61,8 @@
 | <a href="cases/posters-and-typography/photo-to-chibi-diptych/README.zh-CN.md"><img src="cases/posters-and-typography/photo-to-chibi-diptych/preview.webp" width="230" alt="机场窗边的照片里有粉色行李箱和外带咖啡，下方是标题为“Ready for Takeoff!”的水彩 Q 版插画。"></a> | [**照片与 Q 版手账插画上下对照**](cases/posters-and-typography/photo-to-chibi-diptych/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 水彩 Q 版重绘 → 上下两格纪念图 | [@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2132057953473871894) |
 | <a href="cases/posters-and-typography/photo-to-symbol-poster/README.zh-CN.md"><img src="cases/posters-and-typography/photo-to-symbol-poster/preview.webp" width="230" alt="两张海报：毛茸茸的猫咪特写配几何猫咪符号；捧花拥抱的情侣配线条勾勒的抽象拥抱。"></a> | [**上半照片、下半抽象符号的海报**](cases/posters-and-typography/photo-to-symbol-poster/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 提炼几何符号 → 半照片半图形的海报 | [@Noray1_](https://x.com/Noray1_/status/2132183013186552267) |
 | <a href="cases/posters-and-typography/autumn-photo-collage/README.zh-CN.md"><img src="cases/posters-and-typography/autumn-photo-collage/preview.webp" width="230" alt="秋日四宫格拼贴：落叶上的酒红开衫和棕色牛仔裤、纸杯托里的咖啡和可颂、绿色长椅上的费尔岛袜子，以及铺满落叶的公园小径。"></a> | [**秋日四宫格照片拼贴**](cases/posters-and-typography/autumn-photo-collage/README.zh-CN.md)<br><em>文生图</em><br>穿搭和道具 → 同一天的四张照片 → Pinterest 风格拼贴 | [@Naiknelofar788](https://x.com/Naiknelofar788/status/2132000750179844294) |
+| <a href="cases/posters-and-typography/typographic-landmark-marks/README.zh-CN.md"><img src="cases/posters-and-typography/typographic-landmark-marks/preview.webp" width="230" alt="白底上 2×2 排列的黑色字体标志：PARIS 组成埃菲尔铁塔，NEW YORK 组成自由女神像，LONDON 组成大本钟，SYDNEY 组成悉尼歌剧院。"></a> | [**把城市名弯折成地标剪影**](cases/posters-and-typography/typographic-landmark-marks/README.zh-CN.md)<br><em>文生图</em><br>四个主题名称 → 字母融合成剪影 → 2×2 字体标志 | [@Gdgtify](https://x.com/Gdgtify/status/2132772654822130101) |
+| <a href="cases/posters-and-typography/medical-lesion-infographic/README.zh-CN.md"><img src="cases/posters-and-typography/medical-lesion-infographic/preview.webp" width="230" alt="白底 4:5 信息图，标题为“Primary Skin Lesions”，分五格，每格有皮肤 3D 剖面、指示标注、定义和举例。"></a> | [**五种原发性皮损的教科书式信息图**](cases/posters-and-typography/medical-lesion-infographic/README.zh-CN.md)<br><em>文生图</em><br>五个术语 → 带标注的 3D 剖面 → 一页教科书式信息图 | [@DrKamleshDarji1](https://x.com/DrKamleshDarji1/status/2132510807657505062) |
 
 <a id="category-products-and-branding"></a>
 
@@ -77,6 +80,8 @@
 | <a href="cases/products-and-branding/brand-identity-grid/README.zh-CN.md"><img src="cases/products-and-branding/brand-identity-grid/preview.webp" width="230" alt="作者的 Léman Botanics 展示板，以 3 × 3 九宫格呈现标志、色板、包装、文具和应用界面。"></a> | [**九宫格品牌识别展示板**](cases/products-and-branding/brand-identity-grid/README.zh-CN.md)<br><em>文生图</em><br>品牌名和配色 → 九种识别应用 → 3 × 3 展示板 | [@azed_ai](https://x.com/azed_ai/status/2130711561324945765)<br>[作者的提示词](https://x.com/azed_ai/status/2130711566211264841) |
 | <a href="cases/products-and-branding/invented-product-campaign/README.zh-CN.md"><img src="cases/products-and-branding/invented-product-campaign/preview.webp" width="230" alt="三个虚构品牌的九宫格广告：POP 爆米花、MELT 巧克力牛奶和 CLUCK 鸡蛋。"></a> | [**九宫格虚构产品广告**](cases/products-and-branding/invented-product-campaign/README.zh-CN.md)<br><em>文生图</em><br>产品创意或留给模型 → 品牌、配色和九格画面 → 9:16 广告九宫格 | [@ShamsAmin56](https://x.com/ShamsAmin56/status/2131756527656857734)<br>[作者的提示词](https://x.com/ShamsAmin56/status/2131756536154468862) |
 | <a href="cases/products-and-branding/organic-nanotech-object/README.zh-CN.md"><img src="cases/products-and-branding/organic-nanotech-object/preview.webp" width="230" alt="由白色陶瓷板、镀铬机械和电路板重构的人类头骨，双眼发出蓝光，摆在白色实验室的机械臂之间。"></a> | [**把任何物品改造成有机纳米机械**](cases/products-and-branding/organic-nanotech-object/README.zh-CN.md)<br><em>文生图</em><br>物品名称 → 融合镀铬机械和电路 → 洁净实验室 3D 渲染 | [@RockGrokAI](https://x.com/RockGrokAI/status/2132943590972178867) |
+| <a href="cases/products-and-branding/embossed-emblem-macro/README.zh-CN.md"><img src="cases/products-and-branding/embossed-emblem-macro/preview.webp" width="230" alt="两张压纹纸加金属烫箔的微距照：绿底金圈椭圆里的白色三叶草，以及棕底上的铜色放射星芒。"></a> | [**烫金压纹品牌徽章的极近微距**](cases/products-and-branding/embossed-emblem-macro/README.zh-CN.md)<br><em>文生图</em><br>品牌名 → 压纹烫金徽章 → 侧光微距照 | [@AmirMushich](https://x.com/AmirMushich/status/2133324405975449865)<br>[作者的提示词](https://x.com/AmirMushich/status/2133324410056482852) |
+| <a href="cases/products-and-branding/floating-sweater-poster/README.zh-CN.md"><img src="cases/products-and-branding/floating-sweater-poster/preview.webp" width="230" alt="两张海报：燕麦色粗麻花高领毛衣双袖交叉悬浮在深绿背景上，周围有雪花、松果和肉桂棒，顶部写“WINTER KNIT”，底部写“100% Merino Wool”。"></a> | [**悬浮毛衣的冬季针织海报**](cases/products-and-branding/floating-sweater-poster/README.zh-CN.md)<br><em>文生图</em><br>服装描述 → 悬浮棚拍 → 带文字的服装海报 | [@Rakel076](https://x.com/Rakel076/status/2132415357407113600)<br>[作者的提示词](https://x.com/Rakel076/status/2132415359604916626) |
 
 <a id="category-layers-and-cutouts"></a>
 
@@ -92,6 +97,8 @@
 | <a href="cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/illustrated-face-layers/preview.webp" width="230" alt="作者 Flow 演示中的两帧：角色部件先叠放，再逐层展开。"></a> | [**把插画角色的脸拆成七层**](cases/layers-and-cutouts/illustrated-face-layers/README.zh-CN.md)<br><em>图生图</em><br>角色肖像 → 七个对齐图层 → 显露刘海下的额头 | [@AIiswonder](https://x.com/AIiswonder/status/2130446073261179064) |
 | <a href="cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md"><img src="cases/layers-and-cutouts/translucent-ghost/preview.webp" width="230" alt="同一份幽灵素材分别叠在米白和深蓝底色上，以便比较半透明边缘。"></a> | [**边缘半透明的幽灵**](cases/layers-and-cutouts/translucent-ghost/README.zh-CN.md)<br><em>文生图</em><br>描述幽灵 → 输出透明 PNG → 在深浅底色上检查 | [@photonstorm](https://x.com/photonstorm/status/2130348942789390559)<br>[作者的提示词集](https://nano-banana-3.sixfingerpunch.com/) |
 | <a href="cases/layers-and-cutouts/game-ui-layer-split/README.zh-CN.md"><img src="cases/layers-and-cutouts/game-ui-layer-split/preview.webp" width="230" alt="作者的幻灯片：像素风猫咪游戏的首页、在 Google Flow 里拆出的六个图层，以及透明背景上的像素猫插画。"></a> | [**把游戏首页拆成六个图层**](cases/layers-and-cutouts/game-ui-layer-split/README.zh-CN.md)<br><em>图生图</em><br>完成的 UI 稿 → 逐层写明内容 → 六个透明图层 | [@huawei6868](https://x.com/huawei6868/status/2132718067482337372) |
+| <a href="cases/layers-and-cutouts/product-photo-parts/README.zh-CN.md"><img src="cases/layers-and-cutouts/product-photo-parts/preview.webp" width="230" alt="木桌上琥珀色护手霜瓶的照片，旁边是拆出来的四部分：空桌面、后方杂物、无标签的瓶身和单独的标签。"></a> | [**一张商品照拆成桌面、瓶身、标签和杂物**](cases/layers-and-cutouts/product-photo-parts/README.zh-CN.md)<br><em>图生图</em><br>商品照片 → 按部件拆分 → 背景加透明的商品、标签和杂物 | [@uyui_ai](https://x.com/uyui_ai/status/2131974032891539726)<br>[作者的日文文章](https://note.com/uyui_ai/n/n2d8db52c4c63) |
+| <a href="cases/layers-and-cutouts/event-banner-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/event-banner-layers/preview.webp" width="230" alt="一张日文课程横幅，画面里是拿手机的女子和小机器人；旁边是拆出来的三层：背景、人物和文字。"></a> | [**活动横幅拆成背景、人物和文字三层**](cases/layers-and-cutouts/event-banner-layers/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>活动信息 → 四版横幅 → 背景、人物、文字三层 | [@ynakayu](https://x.com/ynakayu/status/2131537332662939742)<br>[作者的日文文章](https://note.com/findujp/n/n9028809dda0a) |
 
 <a id="category-characters-and-game-assets"></a>
 
