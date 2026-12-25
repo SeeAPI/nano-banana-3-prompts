@@ -26,9 +26,9 @@
 
 ## 按类别浏览
 
-共 5 类、70 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+共 5 类、74 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
 
-[人像 (11)](#category-portraits) · [海报与字体排版 (20)](#category-posters-and-typography) · [产品与品牌 (14)](#category-products-and-branding) · [图层与抠图 (13)](#category-layers-and-cutouts) · [角色与游戏素材 (12)](#category-characters-and-game-assets)
+[人像 (13)](#category-portraits) · [海报与字体排版 (21)](#category-posters-and-typography) · [产品与品牌 (14)](#category-products-and-branding) · [图层与抠图 (13)](#category-layers-and-cutouts) · [角色与游戏素材 (13)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -47,6 +47,8 @@
 | <a href="cases/portraits/indigo-agbada-portrait/README.zh-CN.md"><img src="cases/portraits/indigo-agbada-portrait/preview.webp" width="230" alt="身穿靛蓝金绣阿巴达长袍的男士站在砂岩拱廊里，身后是金色时刻的逆光。"></a> | [**金色时刻的阿巴达长袍肖像**](cases/portraits/indigo-agbada-portrait/README.zh-CN.md)<br><em>文生图</em><br>服装和场景 → 金色逆光 → 3:4 人像 | [@createwithabs](https://x.com/createwithabs/status/2135361520381108561) |
 | <a href="cases/portraits/alpine-terrace-overcoat/README.zh-CN.md"><img src="cases/portraits/alpine-terrace-overcoat/preview.webp" width="230" alt="穿黑色系带羊毛大衣、戴皮手套的男士抓着衣领，站在不锈钢温泉池边，身后是松树、落叶松和雪山。"></a> | [**雪山温泉露台上的大衣人像**](cases/portraits/alpine-terrace-overcoat/README.zh-CN.md)<br><em>文生图</em><br>造型和地点 → 45 度硬朗阳光 → 3:4 冬季时装大片 | [@pictsbyai](https://x.com/pictsbyai/status/2134926345012703379)<br>[用自己照片的追加句](https://x.com/pictsbyai/status/2134926345830605236) |
 | <a href="cases/portraits/christmas-tree-snowfall/README.zh-CN.md"><img src="cases/portraits/christmas-tree-snowfall/preview.webp" width="230" alt="穿米白开衫、围深红针织围巾的女子手拿纸咖啡杯，在装饰好的圣诞树旁伸手接雪。"></a> | [**圣诞树旁接雪**](cases/portraits/christmas-tree-snowfall/README.zh-CN.md)<br><em>文生图</em><br>服装和场景 → 飘雪与咖啡馆暖光 → 3:4 生活方式人像 | [@Ziha_ai](https://x.com/Ziha_ai/status/2135038869859176772) |
+| <a href="cases/portraits/night-bridge-triptych/README.zh-CN.md"><img src="cases/portraits/night-bridge-triptych/preview.webp" width="230" alt="上下三格夜景照片，同一位长卷发的年轻女子在城市大桥上：倚着栏杆、身旁车流拖出光影；靠在栏杆边抬头仰望；路灯下风吹头发的特写。"></a> | [**一张照片生成夜桥三联**](cases/portraits/night-bridge-triptych/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 保留长相，放到夜晚的大桥上 → 三格电影感人像 | [@harboriis](https://x.com/harboriis/status/2135766955613425820) |
+| <a href="cases/portraits/holiday-kigurumi-swap/README.zh-CN.md"><img src="cases/portraits/holiday-kigurumi-swap/preview.webp" width="230" alt="三张照片里是同一位留黑色齐刘海的年轻女子，各穿一件没有五官的毛绒玩偶服，脸周围一圈彩色发夹，脖子上挂着串珠项链：蓝底的烤鸡腿、红底的芽甘蓝、黄底的糖霜水果面包。"></a> | [**锁定长相，换上搞怪的圣诞玩偶服**](cases/portraits/holiday-kigurumi-swap/README.zh-CN.md)<br><em>图生图</em><br>你的人像 → 锁定脸和构图，把衣服换成毛绒玩偶服 → 原色背景的圣诞照片 | [@elle_elle_e](https://x.com/elle_elle_e/status/2136079913891594513) |
 
 <a id="category-posters-and-typography"></a>
 
@@ -74,6 +76,7 @@
 | <a href="cases/posters-and-typography/photo-stamp-diptych/README.zh-CN.md"><img src="cases/posters-and-typography/photo-stamp-diptych/preview.webp" width="230" alt="三张双联海报，上半是照片，下半是一枚单色铜版邮票：下雨的水乡小巷配蓝色石桥邮票，手冲咖啡吧台配棕色手冲壶邮票，海岸灯塔配靛蓝灯塔邮票。"></a> | [**上实拍、下单色铜版邮票的双联海报**](cases/posters-and-typography/photo-stamp-diptych/README.zh-CN.md)<br><em>文生图</em><br>场景和墨色 → 上方实拍、下方铜版邮票 → 3:4 双联海报 | [@AXIS95277](https://x.com/AXIS95277/status/2134632892202426441)<br>[作者的提示词（中文文章）](https://x.com/AXIS95277/article/2134632892202426441) |
 | <a href="cases/posters-and-typography/cut-paper-travel-poster/README.zh-CN.md"><img src="cases/posters-and-typography/cut-paper-travel-poster/preview.webp" width="230" alt="装框的剪纸海报：凸起的 TAHOE 字母下面是层叠雪山、缆车、滑雪者、蓝色湖泊和松林。"></a> | [**层叠剪纸旅行海报**](cases/posters-and-typography/cut-paper-travel-poster/README.zh-CN.md)<br><em>文生图</em><br>目的地 → 斜光下层叠的卡纸 → 装框的纸艺海报 | [Google 博客](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
 | <a href="cases/posters-and-typography/balloon-letter-headline/README.zh-CN.md"><img src="cases/posters-and-typography/balloon-letter-headline/preview.webp" width="230" alt="银色铝膜气球拼出 HEAD IN THE CLOUDS，从棉花云里斜着升起，背景是蓝色，前景是大号的 CLOUDS 字母。"></a> | [**从棉花云里升起的银色气球字**](cases/posters-and-typography/balloon-letter-headline/README.zh-CN.md)<br><em>文生图</em><br>短语 → 纸艺布景里的铝膜气球字 → 16:9 棚拍照片 | [Google 博客](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
+| <a href="cases/posters-and-typography/shadow-self-diptych/README.zh-CN.md"><img src="cases/posters-and-typography/shadow-self-diptych/preview.webp" width="230" alt="三张 3:4 上下双联：上半是照片，下半是象牙色纸上的炭笔画。纸飞机的影子变成客机，窗边读书女子的影子长出天使翅膀，麻雀的影子变成雄鹰，每张都配细衬线大写标题。"></a> | [**照片下方画出它可能成为的影子**](cases/posters-and-typography/shadow-self-diptych/README.zh-CN.md)<br><em>图生图</em><br>你的照片 → 上半保留照片，下半重画并改变影子 → 照片加炭笔画的双联海报 | [@Just_sharon7](https://x.com/Just_sharon7/status/2134872087714013275) |
 
 <a id="category-products-and-branding"></a>
 
@@ -134,6 +137,7 @@
 | <a href="cases/characters-and-game-assets/landmark-dioramas/README.zh-CN.md"><img src="cases/characters-and-game-assets/landmark-dioramas/preview.webp" width="230" alt="三个立在浮空底座上的等距微缩模型，背景米白：里约山顶的救世基督像、金门大桥、带花园的泰姬陵。"></a> | [**把地标做成等距微缩模型**](cases/characters-and-game-assets/landmark-dioramas/README.zh-CN.md)<br><em>文生图</em><br>地标和城市 → 浮空底座上的等距微缩模型 → 建筑模型渲染图 | [@egeberkina](https://x.com/egeberkina/status/2135323097976775046) |
 | <a href="cases/characters-and-game-assets/puffer-shadow-characters/README.zh-CN.md"><img src="cases/characters-and-game-assets/puffer-shadow-characters/preview.webp" width="230" alt="三幅群青、红橙和白色的手绘充气风场景：穿绗缝大衣的女子，影子却高举双手；穿红色羽绒服的男子，影子却趴着睡着了；一艘绗缝鲸鱼飞艇飘在一排穿羽绒服的乘客上方。"></a> | [**影子说出真心话的鼓胀角色**](cases/characters-and-game-assets/puffer-shadow-characters/README.zh-CN.md)<br><em>文生图</em><br>主体和隐藏的情绪 → 把主体鼓成羽绒体，配上不相符的影子 → 手绘感 3D 插画 | [@jey_jey_Japa](https://x.com/jey_jey_Japa/status/2135726306717221181)<br>[作者的提示词](https://x.com/jey_jey_Japa/status/2135726311444210088) |
 | <a href="cases/characters-and-game-assets/talking-produce-cast/README.zh-CN.md"><img src="cases/characters-and-game-assets/talking-produce-cast/preview.webp" width="230" alt="胡萝卜、柠檬、番茄、牛油果和草莓长着珠子眼睛、毛线手臂，穿着黏土靴子，在洒满阳光的厨房台面上站成一排，戴着小围巾、眼镜、围裙和毛线帽。"></a> | [**定格动画里的五个果蔬角色**](cases/characters-and-game-assets/talking-produce-cast/README.zh-CN.md)<br><em>文生图</em><br>角色清单 → 给每个角色配服装和道具 → 定格动画微缩照片 | [Google 博客](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
+| <a href="cases/characters-and-game-assets/velvet-chrome-characters/README.zh-CN.md"><img src="cases/characters-and-game-assets/velvet-chrome-characters/preview.webp" width="230" alt="三幅钴蓝、橙红、白、黑四色的光滑喷枪画：戴黑色宽檐帽的面具脸女子拿着银色电话，白色章鱼触手从四周涌来；白色章鱼侍者在高楼间的屋顶晚宴上倒茶；男子端着茶杯，身边一群白鸽和一只铬色鸽子在叫。"></a> | [**白色混沌中淡定的铬面角色**](cases/characters-and-game-assets/velvet-chrome-characters/README.zh-CN.md)<br><em>文生图</em><br>角色、生物和一个小情节 → 让淡定的人物被华丽的白色混沌包围 → 光滑的 2.5D 喷枪插画 | [@jey_jey_Japa](https://x.com/jey_jey_Japa/status/2136091420683374660)<br>[作者的提示词](https://x.com/jey_jey_Japa/status/2136091425414537223) |
 
 ## 把提示词用在自己的图片上
 
