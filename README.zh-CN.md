@@ -26,9 +26,9 @@
 
 ## 按类别浏览
 
-共 5 类、88 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
+共 5 类、93 个案例。点预览图或标题可查看操作步骤与英文提示词；来源列链接到创作者的原帖。
 
-[人像 (15)](#category-portraits) · [海报与字体排版 (23)](#category-posters-and-typography) · [产品与品牌 (18)](#category-products-and-branding) · [图层与抠图 (15)](#category-layers-and-cutouts) · [角色与游戏素材 (17)](#category-characters-and-game-assets)
+[人像 (15)](#category-portraits) · [海报与字体排版 (25)](#category-posters-and-typography) · [产品与品牌 (19)](#category-products-and-branding) · [图层与抠图 (17)](#category-layers-and-cutouts) · [角色与游戏素材 (17)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -82,6 +82,8 @@
 | <a href="cases/posters-and-typography/letter-portrait-poster/README.zh-CN.md"><img src="cases/posters-and-typography/letter-portrait-poster/preview.webp" width="230" alt="穿黑大衣的黑发男子从腰部以上探出一个带细金边的深青色 3D 衬线字母“S”，背景是浅蓝灰色的墙，下半身渐隐成雾，上方是“SOUL AI”，下方是“THE CREATOR”，都是细而疏朗的大写字。"></a> | [**把人像放进巨大的 3D 衬线字母**](cases/posters-and-typography/letter-portrait-poster/README.zh-CN.md)<br><em>图生图</em><br>你的照片、一个字母和两行字 → 把半身像嵌进 3D 衬线字母 → 极简杂志风海报 | [@iamsoulAI](https://x.com/iamsoulAI/status/2136781305501364705) |
 | <a href="cases/posters-and-typography/sculpted-science-days/README.zh-CN.md"><img src="cases/posters-and-typography/sculpted-science-days/preview.webp" width="230" alt="16:9 的四格象牙白浮雕画，深炭灰底，标题是“Four days that shocked humans • Revolutions in science”，四格分别是 Trinity（1945-07-16）、Sputnik 1（1957-10-04）、DNA（1953-02-28）和 Apollo 11（1969-07-20），日期和名称都刻在画面里。"></a> | [**雕塑字形里的四个科学日子**](cases/posters-and-typography/sculpted-science-days/README.zh-CN.md)<br><em>文生图</em><br>四个主题 → 把字体、剪影和图解变成雕塑实体 → 2×2 立体字形网格 | [@Gdgtify](https://x.com/Gdgtify/status/2135421106534355447) |
 
+| <a href="cases/posters-and-typography/holiday-poster-headline-edit/README.zh-CN.md"><img src="cases/posters-and-typography/holiday-poster-headline-edit/preview.webp" width="230" alt="柠檬奶茶海报替换节日促销标题、丝带文案和日期前后的对照图。"></a> | [**替换节日海报的标题、丝带文案和日期**](cases/posters-and-typography/holiday-poster-headline-edit/README.zh-CN.md)<br><em>图生图</em><br>原有海报 → 替换三个文字区域 → 新年活动版本 | [Ethan Chen on DEV Community](https://dev.to/ethanchen/five-nano-banana-3-image-edits-and-where-they-fell-short-28g1) |
+| <a href="cases/posters-and-typography/last-light-cover-title-edit/README.zh-CN.md"><img src="cases/posters-and-typography/last-light-cover-title-edit/preview.webp" width="230" alt="无字深色公寓楼封面与加入奶油色大写 LAST LIGHT 后的同一封面对照图。"></a> | [**给安静的夜景封面添加片名**](cases/posters-and-typography/last-light-cover-title-edit/README.zh-CN.md)<br><em>文生图 → 图生图</em><br>无字封面 → 添加准确片名 → 保留原始照片 | [MusicLab Team on DEV Community](https://dev.to/musiclab/how-to-add-a-song-title-to-cover-art-with-nano-banana-3-4eoh) |
 <a id="category-products-and-branding"></a>
 
 ## 产品与品牌
@@ -107,6 +109,7 @@
 | <a href="cases/products-and-branding/four-sentence-product-photo/README.zh-CN.md"><img src="cases/products-and-branding/four-sentence-product-photo/preview.webp" width="230" alt="两张教程卡片：左边是一只橘色皮革手提包放在石块上，硬朗的阳光下，一只戴橘色皮手套的手正拎起它，下方是这张图的完整提示词；右边是“Copy this.”卡片，列出画面、光线、机位、颜色和动作五行模板。"></a> | [**产品照模板：光线、机位、两种颜色、一个动作**](cases/products-and-branding/four-sentence-product-photo/README.zh-CN.md)<br><em>图生图</em><br>普通产品照 → 填好台面、两种颜色和一个动作 → 阳光下低角度仰拍的产品照 | [@endangered_ai](https://x.com/endangered_ai/status/2137613422900502901) |
 | <a href="cases/products-and-branding/five-ad-edits/README.zh-CN.md"><img src="cases/products-and-branding/five-ad-edits/preview.webp" width="230" alt="三张 ZUZU 汽水广告的教程卡片：“Edit One Detail”把标签改成紫色、模特的头发改成铂金短发；“Localize Your Ads”把标题“FIZZ FIRST.”译成“PRIMA LE BOLLE.”；“Relight One Photo”把同一张照片重新打光成黄金时段和霓虹夜景。"></a> | [**同一张产品广告的五种编辑**](cases/products-and-branding/five-ad-edits/README.zh-CN.md)<br><em>图生图</em><br>一张产品广告 → 改色、抠图、翻译、重新打光或换机位 → 由一张图衍生的整套营销素材 | [@ElevenCreative](https://x.com/ElevenCreative/status/2137602075467071998) |
 
+| <a href="cases/products-and-branding/black-and-white-motorsport/README.zh-CN.md"><img src="cases/products-and-branding/black-and-white-motorsport/preview.webp" width="230" alt="历史赛车车库里的经典银色赛车，呈现为黑白纪实摄影。"></a> | [**历史赛车车库里的银色经典赛车**](cases/products-and-branding/black-and-white-motorsport/README.zh-CN.md)<br><em>文生图</em><br>汽车摄影设定 → 历史车库场景 → 黑白纪实照片 | [KiwiMotion 提示词库](https://kiwimotion.ai/prompts/nano-banana-3-black-and-white-motorsport) |
 <a id="category-layers-and-cutouts"></a>
 
 ## 图层与抠图
@@ -129,6 +132,8 @@
 | <a href="cases/layers-and-cutouts/hover-svg-skyline-poster/README.zh-CN.md"><img src="cases/layers-and-cutouts/hover-svg-skyline-poster/preview.webp" width="230" alt="扁平插画风的城市天际线从中间分开：左边是烈日和桃色云朵下的高楼与蓝色港湾；右边是同一片天际线的夜晚，有弯月、星星、虚线星座和倒映在水面的亮窗，接缝处有一个鼠标指针。"></a> | [**鼠标悬停就入夜的 SVG 城市海报**](cases/layers-and-cutouts/hover-svg-skyline-poster/README.zh-CN.md)<br><em>文生图</em><br>一句话海报需求 → 生成带 CSS 悬停状态的分层矢量代码 → 可交互的 SVG 和一张 PNG 预览 | [@LyalinDotCom](https://x.com/LyalinDotCom/status/2137216169706660310) |
 | <a href="cases/layers-and-cutouts/parallax-lighthouse-layers/README.zh-CN.md"><img src="cases/layers-and-cutouts/parallax-lighthouse-layers/preview.webp" width="230" alt="左边是单独的第 1 层：平静海面上缀满星星的紫色晚霞；右边是五层叠在一起的效果：悬崖上的灯塔亮着光束，远处是雾中的海蚀柱，帆船行驶在青绿色的浪上，前景有松枝框住画面。"></a> | [**一条提示词生成五层视差灯塔**](cases/layers-and-cutouts/parallax-lighthouse-layers/README.zh-CN.md)<br><em>文生图</em><br>一段场景描述 → 由后往前生成五个透明底图层 → 可直接做视差的 PNG 图层组 | [@LyalinDotCom](https://x.com/LyalinDotCom/status/2137702605379850442) |
 
+| <a href="cases/layers-and-cutouts/espresso-machine-transparent-cutout/README.zh-CN.md"><img src="cases/layers-and-cutouts/espresso-machine-transparent-cutout/preview.webp" width="230" alt="阳光下的厨房台面和干净透明的咖啡机、手柄与蒸汽棒抠图。"></a> | [**把咖啡机从杂乱台面中抠成透明素材**](cases/layers-and-cutouts/espresso-machine-transparent-cutout/README.zh-CN.md)<br><em>图生图</em><br>厨房照片 → 对象抠图 → 透明产品素材 | [Google AI on DEV Community](https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l) |
+| <a href="cases/layers-and-cutouts/adventure-board-game/README.zh-CN.md"><img src="cases/layers-and-cutouts/adventure-board-game/preview.webp" width="230" alt="高山河流景观与同一路线被转成木桌上的手工冒险棋盘微缩场景。"></a> | [**把河流山谷变成冒险棋盘微缩场景**](cases/layers-and-cutouts/adventure-board-game/README.zh-CN.md)<br><em>图生图</em><br>参考风景 → Nano Banana 3 Edit → 手工冒险棋盘微缩场景 | [KiwiMotion 提示词库](https://kiwimotion.ai/prompts/nano-banana-3-adventure-board-game) |
 <a id="category-characters-and-game-assets"></a>
 
 ## 角色与游戏素材

@@ -26,9 +26,9 @@ SeeAPI が選んだ画像生成・編集の作例を、プレビューと手順�
 
 ## カテゴリから探す
 
-5カテゴリ、全88作例。プレビューまたはタイトルから手順と英語プロンプトを開けます。出典欄から各作者の投稿に移動できます。
+5カテゴリ、全93作例。プレビューまたはタイトルから手順と英語プロンプトを開けます。出典欄から各作者の投稿に移動できます。
 
-[ポートレート (15)](#category-portraits) · [ポスターとタイポグラフィ (23)](#category-posters-and-typography) · [製品とブランディング (18)](#category-products-and-branding) · [レイヤーと切り抜き (15)](#category-layers-and-cutouts) · [キャラクターとゲーム素材 (17)](#category-characters-and-game-assets)
+[ポートレート (15)](#category-portraits) · [ポスターとタイポグラフィ (25)](#category-posters-and-typography) · [製品とブランディング (19)](#category-products-and-branding) · [レイヤーと切り抜き (17)](#category-layers-and-cutouts) · [キャラクターとゲーム素材 (17)](#category-characters-and-game-assets)
 
 <a id="category-portraits"></a>
 
@@ -82,6 +82,8 @@ SeeAPI が選んだ画像生成・編集の作例を、プレビューと手順�
 | <a href="cases/posters-and-typography/letter-portrait-poster/README.ja.md"><img src="cases/posters-and-typography/letter-portrait-poster/preview.webp" width="230" alt="黒いコートの黒髪の男性が、細い金の縁取りのある深いティールの3Dセリフ文字「S」から腰より上を乗り出している。背景は淡いブルーグレーの壁で、下半身は霧に溶け、上に「SOUL AI」、下に「THE CREATOR」が細く字間の広い大文字で入る。"></a> | [**巨大な3Dセリフ文字の中にポートレートを**](cases/posters-and-typography/letter-portrait-poster/README.ja.md)<br><em>参照画像から生成・編集</em><br>自分の写真、1文字、2行のテキスト → 上半身を3Dセリフ文字にはめ込む → ミニマルな雑誌風ポスター | [@iamsoulAI](https://x.com/iamsoulAI/status/2136781305501364705) |
 | <a href="cases/posters-and-typography/sculpted-science-days/README.ja.md"><img src="cases/posters-and-typography/sculpted-science-days/preview.webp" width="230" alt="濃いチャコールの地にアイボリーのレリーフを4枚並べた16:9のグリッド。タイトルは「Four days that shocked humans • Revolutions in science」で、Trinity（1945-07-16）、Sputnik 1（1957-10-04）、DNA（1953-02-28）、Apollo 11（1969-07-20）を描き、日付と名前が画面に刻まれている。"></a> | [**彫刻になった文字で描く、科学を変えた4日間**](cases/posters-and-typography/sculpted-science-days/README.ja.md)<br><em>テキストから画像を生成</em><br>4つのテーマ → 文字、シルエット、図解を彫刻のような立体にする → 2×2の立体文字のグリッド | [@Gdgtify](https://x.com/Gdgtify/status/2135421106534355447) |
 
+| <a href="cases/posters-and-typography/holiday-poster-headline-edit/README.ja.md"><img src="cases/posters-and-typography/holiday-poster-headline-edit/preview.webp" width="230" alt="ホリデーセールの見出し、リボンの文言、日付を置き換える前後のレモンミルクティー・ポスター。"></a> | [**ホリデーポスターの見出し、リボン、日付を置き換える**](cases/posters-and-typography/holiday-poster-headline-edit/README.ja.md)<br><em>参照画像から生成・編集</em><br>既存ポスター → 3つの文字部分を置換 → 新年キャンペーン版 | [Ethan Chen on DEV Community](https://dev.to/ethanchen/five-nano-banana-3-image-edits-and-where-they-fell-short-28g1) |
+| <a href="cases/posters-and-typography/last-light-cover-title-edit/README.ja.md"><img src="cases/posters-and-typography/last-light-cover-title-edit/preview.webp" width="230" alt="無題の暗い集合住宅のカバーと、クリーム色の大文字で LAST LIGHT を加えた同じカバー。"></a> | [**静かな夜景のカバーにタイトルを加える**](cases/posters-and-typography/last-light-cover-title-edit/README.ja.md)<br><em>テキストから画像を生成 → 参照画像から生成・編集</em><br>無題のカバー → 正確なタイトルを追加 → 元写真を維持 | [MusicLab Team on DEV Community](https://dev.to/musiclab/how-to-add-a-song-title-to-cover-art-with-nano-banana-3-4eoh) |
 <a id="category-products-and-branding"></a>
 
 ## 製品とブランディング
@@ -107,6 +109,7 @@ SeeAPI が選んだ画像生成・編集の作例を、プレビューと手順�
 | <a href="cases/products-and-branding/four-sentence-product-photo/README.ja.md"><img src="cases/products-and-branding/four-sentence-product-photo/preview.webp" width="230" alt="チュートリアルカード2枚。左は硬い日差しの中、石のブロックに置かれたタンジェリン色の革のハンドバッグを、タンジェリン色の革手袋の手が持ち上げる写真で、その下にこのカットの完全なプロンプトがある。右は「Copy this.」のカードで、構図、光、カメラ、色、動きの5行のテンプレートが並ぶ。"></a> | [**製品写真テンプレート：光、カメラ、2色、1つの動き**](cases/products-and-branding/four-sentence-product-photo/README.ja.md)<br><em>参照画像から生成・編集</em><br>普通の製品写真 → 置き場所、2色、1つの動きを埋める → 日差しの中で見上げる製品写真 | [@endangered_ai](https://x.com/endangered_ai/status/2137613422900502901) |
 | <a href="cases/products-and-branding/five-ad-edits/README.ja.md"><img src="cases/products-and-branding/five-ad-edits/preview.webp" width="230" alt="ZUZUソーダの広告を使ったチュートリアルカード3枚。「Edit One Detail」ではラベルを紫に、モデルの髪をプラチナのボブに変え、「Localize Your Ads」では見出しの「FIZZ FIRST.」を「PRIMA LE BOLLE.」に訳し、「Relight One Photo」では同じ写真をゴールデンアワーとネオンの夜に照らし直している。"></a> | [**1枚の製品広告を5通りに編集する**](cases/products-and-branding/five-ad-edits/README.ja.md)<br><em>参照画像から生成・編集</em><br>製品広告1枚 → 色替え、切り抜き、翻訳、ライティング変更、アングル変更 → 1枚から広がるキャンペーン素材 | [@ElevenCreative](https://x.com/ElevenCreative/status/2137602075467071998) |
 
+| <a href="cases/products-and-branding/black-and-white-motorsport/README.ja.md"><img src="cases/products-and-branding/black-and-white-motorsport/preview.webp" width="230" alt="歴史あるモータースポーツ・ガレージに置かれた銀色のレーシングカーを、モノクロの記録写真として描いた画像。"></a> | [**歴史あるモータースポーツ・ガレージの銀色レーシングカー**](cases/products-and-branding/black-and-white-motorsport/README.ja.md)<br><em>テキストから画像を生成</em><br>自動車撮影の指定 → 歴史的な工房シーン → モノクロ記録写真 | [KiwiMotion プロンプトライブラリ](https://kiwimotion.ai/prompts/nano-banana-3-black-and-white-motorsport) |
 <a id="category-layers-and-cutouts"></a>
 
 ## レイヤーと切り抜き
@@ -129,6 +132,8 @@ SeeAPI が選んだ画像生成・編集の作例を、プレビューと手順�
 | <a href="cases/layers-and-cutouts/hover-svg-skyline-poster/README.ja.md"><img src="cases/layers-and-cutouts/hover-svg-skyline-poster/preview.webp" width="230" alt="中央で左右に分かれたフラットなイラストの街並み。左は照りつける太陽と桃色の雲の下に高層ビルと青い港が広がり、右は同じ街並みの夜で、三日月、星、点線の星座、水面に映る明かりのついた窓が描かれ、境目にマウスポインターがある。"></a> | [**ホバーで夜になる SVG の街並みポスター**](cases/layers-and-cutouts/hover-svg-skyline-poster/README.ja.md)<br><em>テキストから画像を生成</em><br>1文のポスターの依頼 → CSS のホバー状態を持つレイヤー構造のベクターコードを生成 → インタラクティブな SVG と PNG プレビュー | [@LyalinDotCom](https://x.com/LyalinDotCom/status/2137216169706660310) |
 | <a href="cases/layers-and-cutouts/parallax-lighthouse-layers/README.ja.md"><img src="cases/layers-and-cutouts/parallax-lighthouse-layers/preview.webp" width="230" alt="左は第1レイヤーのみ。穏やかな海の上に星が瞬く紫の夕焼け。右は5層を重ねた状態で、崖の上の灯台が光を放ち、霧に包まれた海食柱、ティールの波に乗る帆船、手前を縁取る松の枝が見える。"></a> | [**1つのプロンプトで作る5層パララックスの灯台**](cases/layers-and-cutouts/parallax-lighthouse-layers/README.ja.md)<br><em>テキストから画像を生成</em><br>1つのシーン説明 → 奥から手前へ透明背景のレイヤーを5枚生成 → そのままパララックスに使えるPNGレイヤー一式 | [@LyalinDotCom](https://x.com/LyalinDotCom/status/2137702605379850442) |
 
+| <a href="cases/layers-and-cutouts/espresso-machine-transparent-cutout/README.ja.md"><img src="cases/layers-and-cutouts/espresso-machine-transparent-cutout/preview.webp" width="230" alt="日差しのある台所と、エスプレッソマシン、ポルタフィルター、スチームワンドを切り抜いた透明素材。"></a> | [**雑然とした台所からエスプレッソマシンを透明素材に切り抜く**](cases/layers-and-cutouts/espresso-machine-transparent-cutout/README.ja.md)<br><em>参照画像から生成・編集</em><br>キッチン写真 → オブジェクト抽出 → 透明な製品素材 | [Google AI on DEV Community](https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l) |
+| <a href="cases/layers-and-cutouts/adventure-board-game/README.ja.md"><img src="cases/layers-and-cutouts/adventure-board-game/preview.webp" width="230" alt="山岳の川の風景と、同じ川筋を木のテーブル上の手作り冒険ボードゲーム・ジオラマに変換した結果。"></a> | [**河川風景を冒険ボードゲームのジオラマに変換する**](cases/layers-and-cutouts/adventure-board-game/README.ja.md)<br><em>参照画像から生成・編集</em><br>参照風景 → Nano Banana 3 Edit → 手作りボードゲーム・ジオラマ | [KiwiMotion プロンプトライブラリ](https://kiwimotion.ai/prompts/nano-banana-3-adventure-board-game) |
 <a id="category-characters-and-game-assets"></a>
 
 ## キャラクターとゲーム素材
